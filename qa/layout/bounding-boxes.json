@@ -1,0 +1,7317 @@
+{
+  "schema": "measured-layout/3",
+  "size": [
+    1024,
+    1024
+  ],
+  "render_scale": 3,
+  "accepted_story_count": 38,
+  "lead_count": 13,
+  "brief_count": 25,
+  "headline_min_font_px": 18,
+  "body_min_font_px": 12,
+  "text_elements": [
+    {
+      "id": "brand",
+      "kind": "text",
+      "role": "body",
+      "text": "NEWSROOM / WORLD IN ONE IMAGE",
+      "lines": [
+        "NEWSROOM / WORLD IN ONE IMAGE"
+      ],
+      "font_size_px": 13,
+      "weight": "bold",
+      "bbox": [
+        16,
+        8,
+        280.3333333333333,
+        19.0
+      ],
+      "line_boxes": [
+        [
+          16,
+          8,
+          280.3333333333333,
+          19.0
+        ]
+      ],
+      "container": [
+        16,
+        8,
+        508,
+        25
+      ]
+    },
+    {
+      "id": "date",
+      "kind": "text",
+      "role": "date",
+      "text": "05 DEC 2026",
+      "lines": [
+        "05 DEC 2026"
+      ],
+      "font_size_px": 53,
+      "weight": "bold",
+      "bbox": [
+        16,
+        31,
+        393.3333333333333,
+        71.0
+      ],
+      "line_boxes": [
+        [
+          16,
+          31,
+          393.3333333333333,
+          71.0
+        ]
+      ],
+      "container": [
+        16,
+        31,
+        508,
+        80
+      ]
+    },
+    {
+      "id": "date-basis",
+      "kind": "text",
+      "role": "body",
+      "text": "Event or first report on 5 Dec, in any time zone",
+      "lines": [
+        "Event or first report on 5 Dec, in any time zone"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        18,
+        90,
+        301.3333333333333,
+        101.33333333333333
+      ],
+      "line_boxes": [
+        [
+          18,
+          90,
+          301.3333333333333,
+          101.33333333333333
+        ]
+      ],
+      "container": [
+        18,
+        90,
+        508,
+        105
+      ]
+    },
+    {
+      "id": "main-lead",
+      "kind": "text",
+      "role": "headline",
+      "text": "PAKISTAN MINE RESCUE",
+      "lines": [
+        "PAKISTAN MINE RESCUE"
+      ],
+      "font_size_px": 32,
+      "weight": "bold",
+      "bbox": [
+        546,
+        9,
+        977.3333333333333,
+        33.33333333333333
+      ],
+      "line_boxes": [
+        [
+          546,
+          9,
+          977.3333333333333,
+          33.33333333333333
+        ]
+      ],
+      "container": [
+        546,
+        9,
+        1004,
+        81
+      ]
+    },
+    {
+      "id": "main-source",
+      "kind": "text",
+      "role": "body",
+      "text": "L01 / 4 Dec attack / 5 Dec rescue: 950",
+      "lines": [
+        "L01 / 4 Dec attack / 5 Dec rescue: 950"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        546,
+        90,
+        776.6666666666666,
+        100.33333333333333
+      ],
+      "line_boxes": [
+        [
+          546,
+          90,
+          776.6666666666666,
+          100.33333333333333
+        ]
+      ],
+      "container": [
+        546,
+        90,
+        1004,
+        105
+      ]
+    },
+    {
+      "id": "metric-value-0",
+      "kind": "text",
+      "role": "body",
+      "text": "38",
+      "lines": [
+        "38"
+      ],
+      "font_size_px": 28,
+      "weight": "bold",
+      "bbox": [
+        16,
+        117,
+        55.0,
+        138.0
+      ],
+      "line_boxes": [
+        [
+          16,
+          117,
+          55.0,
+          138.0
+        ]
+      ],
+      "container": [
+        16,
+        117,
+        208,
+        143
+      ]
+    },
+    {
+      "id": "metric-label-0",
+      "kind": "text",
+      "role": "body",
+      "text": "stories / 13 leads + 25 briefs",
+      "lines": [
+        "stories / 13 leads + 25 briefs"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        16,
+        150,
+        189.33333333333334,
+        160.33333333333334
+      ],
+      "line_boxes": [
+        [
+          16,
+          150,
+          189.33333333333334,
+          160.33333333333334
+        ]
+      ],
+      "container": [
+        16,
+        150,
+        208,
+        165
+      ]
+    },
+    {
+      "id": "metric-value-1",
+      "kind": "text",
+      "role": "body",
+      "text": "13",
+      "lines": [
+        "13"
+      ],
+      "font_size_px": 28,
+      "weight": "bold",
+      "bbox": [
+        216,
+        117,
+        255.0,
+        138.0
+      ],
+      "line_boxes": [
+        [
+          216,
+          117,
+          255.0,
+          138.0
+        ]
+      ],
+      "container": [
+        216,
+        117,
+        408,
+        143
+      ]
+    },
+    {
+      "id": "metric-label-1",
+      "kind": "text",
+      "role": "body",
+      "text": "lead scenes / L01-L13",
+      "lines": [
+        "lead scenes / L01-L13"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        216,
+        150,
+        347.0,
+        160.33333333333334
+      ],
+      "line_boxes": [
+        [
+          216,
+          150,
+          347.0,
+          160.33333333333334
+        ]
+      ],
+      "container": [
+        216,
+        150,
+        408,
+        165
+      ]
+    },
+    {
+      "id": "metric-value-2",
+      "kind": "text",
+      "role": "body",
+      "text": "26",
+      "lines": [
+        "26"
+      ],
+      "font_size_px": 28,
+      "weight": "bold",
+      "bbox": [
+        416,
+        117,
+        455.0,
+        138.0
+      ],
+      "line_boxes": [
+        [
+          416,
+          117,
+          455.0,
+          138.0
+        ]
+      ],
+      "container": [
+        416,
+        117,
+        608,
+        143
+      ]
+    },
+    {
+      "id": "metric-label-2",
+      "kind": "text",
+      "role": "body",
+      "text": "China deaths / L03",
+      "lines": [
+        "China deaths / L03"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        416,
+        150,
+        528.6666666666666,
+        160.33333333333334
+      ],
+      "line_boxes": [
+        [
+          416,
+          150,
+          528.6666666666666,
+          160.33333333333334
+        ]
+      ],
+      "container": [
+        416,
+        150,
+        608,
+        165
+      ]
+    },
+    {
+      "id": "metric-value-3",
+      "kind": "text",
+      "role": "body",
+      "text": "950",
+      "lines": [
+        "950"
+      ],
+      "font_size_px": 28,
+      "weight": "bold",
+      "bbox": [
+        616,
+        117,
+        674.3333333333334,
+        138.0
+      ],
+      "line_boxes": [
+        [
+          616,
+          117,
+          674.3333333333334,
+          138.0
+        ]
+      ],
+      "container": [
+        616,
+        117,
+        808,
+        143
+      ]
+    },
+    {
+      "id": "metric-label-3",
+      "kind": "text",
+      "role": "body",
+      "text": "Pakistan rescued / L01",
+      "lines": [
+        "Pakistan rescued / L01"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        616,
+        150,
+        751.3333333333334,
+        160.33333333333334
+      ],
+      "line_boxes": [
+        [
+          616,
+          150,
+          751.3333333333334,
+          160.33333333333334
+        ]
+      ],
+      "container": [
+        616,
+        150,
+        808,
+        165
+      ]
+    },
+    {
+      "id": "metric-value-4",
+      "kind": "text",
+      "role": "body",
+      "text": "2.2 GW",
+      "lines": [
+        "2.2 GW"
+      ],
+      "font_size_px": 28,
+      "weight": "bold",
+      "bbox": [
+        816,
+        117,
+        929.3333333333334,
+        138.0
+      ],
+      "line_boxes": [
+        [
+          816,
+          117,
+          929.3333333333334,
+          138.0
+        ]
+      ],
+      "container": [
+        816,
+        117,
+        1008,
+        143
+      ]
+    },
+    {
+      "id": "metric-label-4",
+      "kind": "text",
+      "role": "body",
+      "text": "power approvals / B22",
+      "lines": [
+        "power approvals / B22"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        816,
+        150,
+        950.6666666666666,
+        161.33333333333334
+      ],
+      "line_boxes": [
+        [
+          816,
+          150,
+          950.6666666666666,
+          161.33333333333334
+        ]
+      ],
+      "container": [
+        816,
+        150,
+        1008,
+        165
+      ]
+    },
+    {
+      "id": "L01-scene",
+      "kind": "illustration",
+      "bbox": [
+        24,
+        185,
+        66,
+        215
+      ],
+      "container": [
+        24,
+        185,
+        66,
+        215
+      ]
+    },
+    {
+      "id": "L01-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L01 / Reuters",
+      "lines": [
+        "L01 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        77,
+        187,
+        167.0,
+        197.0
+      ],
+      "line_boxes": [
+        [
+          77,
+          187,
+          167.0,
+          197.0
+        ]
+      ],
+      "container": [
+        77,
+        187,
+        248,
+        204
+      ]
+    },
+    {
+      "id": "L01-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "PAKISTAN / RESCUE UPDATE",
+      "lines": [
+        "PAKISTAN / RESCUE",
+        "UPDATE"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        24,
+        218,
+        221.33333333333334,
+        253.33333333333334
+      ],
+      "line_boxes": [
+        [
+          24,
+          218,
+          221.33333333333334,
+          233.0
+        ],
+        [
+          24,
+          240,
+          104.0,
+          253.33333333333334
+        ]
+      ],
+      "container": [
+        24,
+        218,
+        250,
+        261
+      ]
+    },
+    {
+      "id": "L01-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "4 Dec attack / 5 Dec rescue",
+      "lines": [
+        "4 Dec attack / 5 Dec rescue"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        24,
+        266,
+        190.33333333333334,
+        276.3333333333333
+      ],
+      "line_boxes": [
+        [
+          24,
+          266,
+          190.33333333333334,
+          276.3333333333333
+        ]
+      ],
+      "container": [
+        24,
+        266,
+        250,
+        282
+      ]
+    },
+    {
+      "id": "L02-scene",
+      "kind": "illustration",
+      "bbox": [
+        274,
+        185,
+        316,
+        215
+      ],
+      "container": [
+        274,
+        185,
+        316,
+        215
+      ]
+    },
+    {
+      "id": "L02-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L02 / Reuters",
+      "lines": [
+        "L02 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        327,
+        187,
+        417.0,
+        197.0
+      ],
+      "line_boxes": [
+        [
+          327,
+          187,
+          417.0,
+          197.0
+        ]
+      ],
+      "container": [
+        327,
+        187,
+        498,
+        204
+      ]
+    },
+    {
+      "id": "L02-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "UKRAINE STRIKES / 4 DEAD",
+      "lines": [
+        "UKRAINE STRIKES / 4",
+        "DEAD"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        274,
+        218,
+        487.33333333333337,
+        253.0
+      ],
+      "line_boxes": [
+        [
+          274,
+          218,
+          487.33333333333337,
+          233.0
+        ],
+        [
+          274,
+          240,
+          330.0,
+          253.0
+        ]
+      ],
+      "container": [
+        274,
+        218,
+        500,
+        261
+      ]
+    },
+    {
+      "id": "L02-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "25 missiles / 123 drones reported",
+      "lines": [
+        "25 missiles / 123 drones reported"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        274,
+        266,
+        475.66666666666663,
+        277.3333333333333
+      ],
+      "line_boxes": [
+        [
+          274,
+          266,
+          475.66666666666663,
+          277.3333333333333
+        ]
+      ],
+      "container": [
+        274,
+        266,
+        500,
+        282
+      ]
+    },
+    {
+      "id": "L03-scene",
+      "kind": "illustration",
+      "bbox": [
+        524,
+        185,
+        566,
+        215
+      ],
+      "container": [
+        524,
+        185,
+        566,
+        215
+      ]
+    },
+    {
+      "id": "L03-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L03 / Reuters",
+      "lines": [
+        "L03 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        577,
+        187,
+        667.0,
+        197.0
+      ],
+      "line_boxes": [
+        [
+          577,
+          187,
+          667.0,
+          197.0
+        ]
+      ],
+      "container": [
+        577,
+        187,
+        748,
+        204
+      ]
+    },
+    {
+      "id": "L03-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "CHINA TUNNEL FIRE / 26",
+      "lines": [
+        "CHINA TUNNEL FIRE /",
+        "26"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        524,
+        218,
+        739.3333333333334,
+        253.66666666666666
+      ],
+      "line_boxes": [
+        [
+          524,
+          218,
+          739.3333333333334,
+          233.0
+        ],
+        [
+          524,
+          240,
+          549.0,
+          253.66666666666666
+        ]
+      ],
+      "container": [
+        524,
+        218,
+        750,
+        261
+      ]
+    },
+    {
+      "id": "L03-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "First reported 5 Dec; CCTV: 26",
+      "lines": [
+        "First reported 5 Dec; CCTV: 26"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        524,
+        266,
+        705.3333333333334,
+        277.3333333333333
+      ],
+      "line_boxes": [
+        [
+          524,
+          266,
+          705.3333333333334,
+          277.3333333333333
+        ]
+      ],
+      "container": [
+        524,
+        266,
+        750,
+        282
+      ]
+    },
+    {
+      "id": "L04-scene",
+      "kind": "illustration",
+      "bbox": [
+        774,
+        185,
+        816,
+        215
+      ],
+      "container": [
+        774,
+        185,
+        816,
+        215
+      ]
+    },
+    {
+      "id": "L04-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L04 / Reuters",
+      "lines": [
+        "L04 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        827,
+        187,
+        917.0,
+        197.0
+      ],
+      "line_boxes": [
+        [
+          827,
+          187,
+          917.0,
+          197.0
+        ]
+      ],
+      "container": [
+        827,
+        187,
+        998,
+        204
+      ]
+    },
+    {
+      "id": "L04-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "NIGERIA ATTACKS / 30+ CLAIM",
+      "lines": [
+        "NIGERIA ATTACKS /",
+        "30+ CLAIM"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        774,
+        218,
+        966.6666666666666,
+        253.66666666666666
+      ],
+      "line_boxes": [
+        [
+          774,
+          218,
+          966.6666666666666,
+          233.0
+        ],
+        [
+          774,
+          240,
+          883.6666666666666,
+          253.66666666666666
+        ]
+      ],
+      "container": [
+        774,
+        218,
+        1000,
+        261
+      ]
+    },
+    {
+      "id": "L04-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "Youth group via Reuters; unverified",
+      "lines": [
+        "Youth group via Reuters; unverified"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        774,
+        266,
+        986.0,
+        277.3333333333333
+      ],
+      "line_boxes": [
+        [
+          774,
+          266,
+          986.0,
+          277.3333333333333
+        ]
+      ],
+      "container": [
+        774,
+        266,
+        1000,
+        282
+      ]
+    },
+    {
+      "id": "L05-scene",
+      "kind": "illustration",
+      "bbox": [
+        24,
+        297,
+        66,
+        327
+      ],
+      "container": [
+        24,
+        297,
+        66,
+        327
+      ]
+    },
+    {
+      "id": "L05-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L05 / Reuters",
+      "lines": [
+        "L05 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        77,
+        299,
+        167.0,
+        309.0
+      ],
+      "line_boxes": [
+        [
+          77,
+          299,
+          167.0,
+          309.0
+        ]
+      ],
+      "container": [
+        77,
+        299,
+        248,
+        316
+      ]
+    },
+    {
+      "id": "L05-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "GAMBIA VOTES / 1.1M",
+      "lines": [
+        "GAMBIA VOTES / 1.1M"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        24,
+        330,
+        246.66666666666666,
+        345.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          330,
+          246.66666666666666,
+          345.0
+        ]
+      ],
+      "container": [
+        24,
+        330,
+        250,
+        373
+      ]
+    },
+    {
+      "id": "L05-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "Seven candidates; third-term bid",
+      "lines": [
+        "Seven candidates; third-term bid"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        24,
+        378,
+        221.66666666666666,
+        388.6666666666667
+      ],
+      "line_boxes": [
+        [
+          24,
+          378,
+          221.66666666666666,
+          388.6666666666667
+        ]
+      ],
+      "container": [
+        24,
+        378,
+        250,
+        394
+      ]
+    },
+    {
+      "id": "L06-scene",
+      "kind": "illustration",
+      "bbox": [
+        274,
+        297,
+        316,
+        327
+      ],
+      "container": [
+        274,
+        297,
+        316,
+        327
+      ]
+    },
+    {
+      "id": "L06-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L06 / Reuters",
+      "lines": [
+        "L06 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        327,
+        299,
+        417.0,
+        309.0
+      ],
+      "line_boxes": [
+        [
+          327,
+          299,
+          417.0,
+          309.0
+        ]
+      ],
+      "container": [
+        327,
+        299,
+        498,
+        316
+      ]
+    },
+    {
+      "id": "L06-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "F-16 DOWN / PILOT SAFE",
+      "lines": [
+        "F-16 DOWN / PILOT",
+        "SAFE"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        274,
+        330,
+        467.0,
+        365.6666666666667
+      ],
+      "line_boxes": [
+        [
+          274,
+          330,
+          467.0,
+          345.0
+        ],
+        [
+          274,
+          352,
+          325.3333333333333,
+          365.6666666666667
+        ]
+      ],
+      "container": [
+        274,
+        330,
+        500,
+        373
+      ]
+    },
+    {
+      "id": "L06-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "First reported 5 Dec: dispute",
+      "lines": [
+        "First reported 5 Dec: dispute"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        274,
+        378,
+        445.66666666666663,
+        389.3333333333333
+      ],
+      "line_boxes": [
+        [
+          274,
+          378,
+          445.66666666666663,
+          389.3333333333333
+        ]
+      ],
+      "container": [
+        274,
+        378,
+        500,
+        394
+      ]
+    },
+    {
+      "id": "L07-scene",
+      "kind": "illustration",
+      "bbox": [
+        524,
+        297,
+        566,
+        327
+      ],
+      "container": [
+        524,
+        297,
+        566,
+        327
+      ]
+    },
+    {
+      "id": "L07-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L07 / Reuters",
+      "lines": [
+        "L07 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        577,
+        299,
+        667.0,
+        309.0
+      ],
+      "line_boxes": [
+        [
+          577,
+          299,
+          667.0,
+          309.0
+        ]
+      ],
+      "container": [
+        577,
+        299,
+        748,
+        316
+      ]
+    },
+    {
+      "id": "L07-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "MI6: AI / CYBER RISK",
+      "lines": [
+        "MI6: AI / CYBER RISK"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        524,
+        330,
+        735.0,
+        345.0
+      ],
+      "line_boxes": [
+        [
+          524,
+          330,
+          735.0,
+          345.0
+        ]
+      ],
+      "container": [
+        524,
+        330,
+        750,
+        373
+      ]
+    },
+    {
+      "id": "L07-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "AI escalation and disruption",
+      "lines": [
+        "AI escalation and disruption"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        524,
+        378,
+        691.3333333333334,
+        389.3333333333333
+      ],
+      "line_boxes": [
+        [
+          524,
+          378,
+          691.3333333333334,
+          389.3333333333333
+        ]
+      ],
+      "container": [
+        524,
+        378,
+        750,
+        394
+      ]
+    },
+    {
+      "id": "L08-scene",
+      "kind": "illustration",
+      "bbox": [
+        774,
+        297,
+        816,
+        327
+      ],
+      "container": [
+        774,
+        297,
+        816,
+        327
+      ]
+    },
+    {
+      "id": "L08-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L08 / Reuters",
+      "lines": [
+        "L08 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        827,
+        299,
+        917.0,
+        309.0
+      ],
+      "line_boxes": [
+        [
+          827,
+          299,
+          917.0,
+          309.0
+        ]
+      ],
+      "container": [
+        827,
+        299,
+        998,
+        316
+      ]
+    },
+    {
+      "id": "L08-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "GERMANY: AFD BID",
+      "lines": [
+        "GERMANY: AFD BID"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        774,
+        330,
+        969.6666666666666,
+        343.6666666666667
+      ],
+      "line_boxes": [
+        [
+          774,
+          330,
+          969.6666666666666,
+          343.6666666666667
+        ]
+      ],
+      "container": [
+        774,
+        330,
+        1000,
+        373
+      ]
+    },
+    {
+      "id": "L08-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "Three seats short of a majority",
+      "lines": [
+        "Three seats short of a majority"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        774,
+        378,
+        959.3333333333334,
+        389.3333333333333
+      ],
+      "line_boxes": [
+        [
+          774,
+          378,
+          959.3333333333334,
+          389.3333333333333
+        ]
+      ],
+      "container": [
+        774,
+        378,
+        1000,
+        394
+      ]
+    },
+    {
+      "id": "L09-scene",
+      "kind": "illustration",
+      "bbox": [
+        24,
+        409,
+        66,
+        439
+      ],
+      "container": [
+        24,
+        409,
+        66,
+        439
+      ]
+    },
+    {
+      "id": "L09-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L09 / AP",
+      "lines": [
+        "L09 / AP"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        77,
+        411,
+        132.33333333333334,
+        421.0
+      ],
+      "line_boxes": [
+        [
+          77,
+          411,
+          132.33333333333334,
+          421.0
+        ]
+      ],
+      "container": [
+        77,
+        411,
+        248,
+        428
+      ]
+    },
+    {
+      "id": "L09-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "DOHA FORUM / STALEMATE",
+      "lines": [
+        "DOHA FORUM /",
+        "STALEMATE"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        24,
+        442,
+        176.33333333333334,
+        477.6666666666667
+      ],
+      "line_boxes": [
+        [
+          24,
+          442,
+          176.33333333333334,
+          457.0
+        ],
+        [
+          24,
+          464,
+          140.66666666666669,
+          477.6666666666667
+        ]
+      ],
+      "container": [
+        24,
+        442,
+        250,
+        485
+      ]
+    },
+    {
+      "id": "L09-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "Mediators warn of deadlock",
+      "lines": [
+        "Mediators warn of deadlock"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        24,
+        490,
+        190.0,
+        499.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          490,
+          190.0,
+          499.0
+        ]
+      ],
+      "container": [
+        24,
+        490,
+        250,
+        506
+      ]
+    },
+    {
+      "id": "L10-scene",
+      "kind": "illustration",
+      "bbox": [
+        274,
+        409,
+        316,
+        439
+      ],
+      "container": [
+        274,
+        409,
+        316,
+        439
+      ]
+    },
+    {
+      "id": "L10-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L10 / Reuters",
+      "lines": [
+        "L10 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        327,
+        411,
+        417.0,
+        421.0
+      ],
+      "line_boxes": [
+        [
+          327,
+          411,
+          417.0,
+          421.0
+        ]
+      ],
+      "container": [
+        327,
+        411,
+        498,
+        428
+      ]
+    },
+    {
+      "id": "L10-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "AUSTRALIA HEAT / FIRE RISK",
+      "lines": [
+        "AUSTRALIA HEAT /",
+        "FIRE RISK"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        274,
+        442,
+        458.33333333333337,
+        477.6666666666667
+      ],
+      "line_boxes": [
+        [
+          274,
+          442,
+          458.33333333333337,
+          457.0
+        ],
+        [
+          274,
+          464,
+          373.6666666666667,
+          477.6666666666667
+        ]
+      ],
+      "container": [
+        274,
+        442,
+        500,
+        485
+      ]
+    },
+    {
+      "id": "L10-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "High fire danger in southeast",
+      "lines": [
+        "High fire danger in southeast"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        274,
+        490,
+        449.0,
+        501.3333333333333
+      ],
+      "line_boxes": [
+        [
+          274,
+          490,
+          449.0,
+          501.3333333333333
+        ]
+      ],
+      "container": [
+        274,
+        490,
+        500,
+        506
+      ]
+    },
+    {
+      "id": "L11-scene",
+      "kind": "illustration",
+      "bbox": [
+        524,
+        409,
+        566,
+        439
+      ],
+      "container": [
+        524,
+        409,
+        566,
+        439
+      ]
+    },
+    {
+      "id": "L11-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L11 / Reuters",
+      "lines": [
+        "L11 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        577,
+        411,
+        667.0,
+        421.0
+      ],
+      "line_boxes": [
+        [
+          577,
+          411,
+          667.0,
+          421.0
+        ]
+      ],
+      "container": [
+        577,
+        411,
+        748,
+        428
+      ]
+    },
+    {
+      "id": "L11-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "INDIA: NARANG LEADS IOA",
+      "lines": [
+        "INDIA: NARANG",
+        "LEADS IOA"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        524,
+        442,
+        681.6666666666666,
+        477.6666666666667
+      ],
+      "line_boxes": [
+        [
+          524,
+          442,
+          681.6666666666666,
+          455.6666666666667
+        ],
+        [
+          524,
+          464,
+          631.3333333333334,
+          477.6666666666667
+        ]
+      ],
+      "container": [
+        524,
+        442,
+        750,
+        485
+      ]
+    },
+    {
+      "id": "L11-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "2036 Olympic bid in focus",
+      "lines": [
+        "2036 Olympic bid in focus"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        524,
+        490,
+        680.3333333333334,
+        501.3333333333333
+      ],
+      "line_boxes": [
+        [
+          524,
+          490,
+          680.3333333333334,
+          501.3333333333333
+        ]
+      ],
+      "container": [
+        524,
+        490,
+        750,
+        506
+      ]
+    },
+    {
+      "id": "L12-scene",
+      "kind": "illustration",
+      "bbox": [
+        774,
+        409,
+        816,
+        439
+      ],
+      "container": [
+        774,
+        409,
+        816,
+        439
+      ]
+    },
+    {
+      "id": "L12-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L12 / Reuters",
+      "lines": [
+        "L12 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        827,
+        411,
+        917.0,
+        421.0
+      ],
+      "line_boxes": [
+        [
+          827,
+          411,
+          917.0,
+          421.0
+        ]
+      ],
+      "container": [
+        827,
+        411,
+        998,
+        428
+      ]
+    },
+    {
+      "id": "L12-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "VENEZUELA: CONVOY HIT",
+      "lines": [
+        "VENEZUELA: CONVOY",
+        "HIT"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        774,
+        442,
+        992.0,
+        477.0
+      ],
+      "line_boxes": [
+        [
+          774,
+          442,
+          992.0,
+          455.6666666666667
+        ],
+        [
+          774,
+          464,
+          808.0,
+          477.0
+        ]
+      ],
+      "container": [
+        774,
+        442,
+        1000,
+        485
+      ]
+    },
+    {
+      "id": "L12-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "Stones and bottles; convoy goes on",
+      "lines": [
+        "Stones and bottles; convoy goes on"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        774,
+        490,
+        988.6666666666666,
+        501.3333333333333
+      ],
+      "line_boxes": [
+        [
+          774,
+          490,
+          988.6666666666666,
+          501.3333333333333
+        ]
+      ],
+      "container": [
+        774,
+        490,
+        1000,
+        506
+      ]
+    },
+    {
+      "id": "L13-scene",
+      "kind": "illustration",
+      "bbox": [
+        24,
+        521,
+        66,
+        551
+      ],
+      "container": [
+        24,
+        521,
+        66,
+        551
+      ]
+    },
+    {
+      "id": "L13-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "L13 / Reuters",
+      "lines": [
+        "L13 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        77,
+        523,
+        167.0,
+        533.0
+      ],
+      "line_boxes": [
+        [
+          77,
+          523,
+          167.0,
+          533.0
+        ]
+      ],
+      "container": [
+        77,
+        523,
+        248,
+        540
+      ]
+    },
+    {
+      "id": "L13-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "EXECUTION SET / 2009 ATTACK KILLED 13",
+      "lines": [
+        "EXECUTION SET /",
+        "2009 ATTACK",
+        "KILLED 13"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        24,
+        554,
+        196.33333333333334,
+        609.6666666666666
+      ],
+      "line_boxes": [
+        [
+          24,
+          554,
+          196.33333333333334,
+          569.0
+        ],
+        [
+          24,
+          575,
+          158.33333333333334,
+          588.6666666666666
+        ],
+        [
+          24,
+          596,
+          126.0,
+          609.6666666666666
+        ]
+      ],
+      "container": [
+        24,
+        554,
+        250,
+        617
+      ]
+    },
+    {
+      "id": "L13-fact",
+      "kind": "text",
+      "role": "body",
+      "text": "5 Dec preparations",
+      "lines": [
+        "5 Dec preparations"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        77,
+        539,
+        191.66666666666669,
+        550.3333333333334
+      ],
+      "line_boxes": [
+        [
+          77,
+          539,
+          191.66666666666669,
+          550.3333333333334
+        ]
+      ],
+      "container": [
+        77,
+        539,
+        248,
+        554
+      ]
+    },
+    {
+      "id": "map-title",
+      "kind": "text",
+      "role": "body",
+      "text": "STORY MAP / REGION -> LEDGER IDS",
+      "lines": [
+        "STORY MAP / REGION -> LEDGER IDS"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        276,
+        519,
+        523.0,
+        529.0
+      ],
+      "line_boxes": [
+        [
+          276,
+          519,
+          523.0,
+          529.0
+        ]
+      ],
+      "container": [
+        276,
+        519,
+        998,
+        535
+      ]
+    },
+    {
+      "id": "map-region-0",
+      "kind": "text",
+      "role": "body",
+      "text": "N AMERICA",
+      "lines": [
+        "N AMERICA"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        287,
+        542,
+        362.3333333333333,
+        550.6666666666666
+      ],
+      "line_boxes": [
+        [
+          287,
+          542,
+          362.3333333333333,
+          550.6666666666666
+        ]
+      ],
+      "container": [
+        287,
+        542,
+        419,
+        557
+      ]
+    },
+    {
+      "id": "map-ids-0",
+      "kind": "text",
+      "role": "body",
+      "text": "L13",
+      "lines": [
+        "L13"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        287,
+        560,
+        309.0,
+        568.6666666666666
+      ],
+      "line_boxes": [
+        [
+          287,
+          560,
+          309.0,
+          568.6666666666666
+        ]
+      ],
+      "container": [
+        287,
+        560,
+        419,
+        575
+      ]
+    },
+    {
+      "id": "map-region-1",
+      "kind": "text",
+      "role": "body",
+      "text": "LAT AM/CARIB",
+      "lines": [
+        "LAT AM/CARIB"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        432,
+        542,
+        527.0,
+        552.0
+      ],
+      "line_boxes": [
+        [
+          432,
+          542,
+          527.0,
+          552.0
+        ]
+      ],
+      "container": [
+        432,
+        542,
+        564,
+        557
+      ]
+    },
+    {
+      "id": "map-ids-1",
+      "kind": "text",
+      "role": "body",
+      "text": "L12 / B15",
+      "lines": [
+        "L12 / B15"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        432,
+        560,
+        489.0,
+        570.0
+      ],
+      "line_boxes": [
+        [
+          432,
+          560,
+          489.0,
+          570.0
+        ]
+      ],
+      "container": [
+        432,
+        560,
+        564,
+        575
+      ]
+    },
+    {
+      "id": "map-region-2",
+      "kind": "text",
+      "role": "body",
+      "text": "EUROPE",
+      "lines": [
+        "EUROPE"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        577,
+        542,
+        631.3333333333334,
+        550.6666666666666
+      ],
+      "line_boxes": [
+        [
+          577,
+          542,
+          631.3333333333334,
+          550.6666666666666
+        ]
+      ],
+      "container": [
+        577,
+        542,
+        709,
+        557
+      ]
+    },
+    {
+      "id": "map-ids-2",
+      "kind": "text",
+      "role": "body",
+      "text": "L02 / L07 / L08",
+      "lines": [
+        "L02 / L07 / L08"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        577,
+        560,
+        666.3333333333334,
+        570.0
+      ],
+      "line_boxes": [
+        [
+          577,
+          560,
+          666.3333333333334,
+          570.0
+        ]
+      ],
+      "container": [
+        577,
+        560,
+        709,
+        575
+      ]
+    },
+    {
+      "id": "map-region-3",
+      "kind": "text",
+      "role": "body",
+      "text": "MIDDLE EAST",
+      "lines": [
+        "MIDDLE EAST"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        722,
+        542,
+        812.6666666666666,
+        550.6666666666666
+      ],
+      "line_boxes": [
+        [
+          722,
+          542,
+          812.6666666666666,
+          550.6666666666666
+        ]
+      ],
+      "container": [
+        722,
+        542,
+        854,
+        557
+      ]
+    },
+    {
+      "id": "map-ids-3",
+      "kind": "text",
+      "role": "body",
+      "text": "L06 / L09",
+      "lines": [
+        "L06 / L09"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        722,
+        560,
+        777.6666666666666,
+        570.0
+      ],
+      "line_boxes": [
+        [
+          722,
+          560,
+          777.6666666666666,
+          570.0
+        ]
+      ],
+      "container": [
+        722,
+        560,
+        854,
+        575
+      ]
+    },
+    {
+      "id": "map-region-4",
+      "kind": "text",
+      "role": "body",
+      "text": "AFRICA",
+      "lines": [
+        "AFRICA"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        867,
+        542,
+        916.3333333333334,
+        550.6666666666666
+      ],
+      "line_boxes": [
+        [
+          867,
+          542,
+          916.3333333333334,
+          550.6666666666666
+        ]
+      ],
+      "container": [
+        867,
+        542,
+        999,
+        557
+      ]
+    },
+    {
+      "id": "map-ids-4",
+      "kind": "text",
+      "role": "body",
+      "text": "L04 / L05",
+      "lines": [
+        "L04 / L05"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        867,
+        560,
+        922.6666666666666,
+        570.0
+      ],
+      "line_boxes": [
+        [
+          867,
+          560,
+          922.6666666666666,
+          570.0
+        ]
+      ],
+      "container": [
+        867,
+        560,
+        999,
+        575
+      ]
+    },
+    {
+      "id": "map-region-5",
+      "kind": "text",
+      "role": "body",
+      "text": "SOUTH ASIA",
+      "lines": [
+        "SOUTH ASIA"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        287,
+        581,
+        369.6666666666667,
+        589.6666666666666
+      ],
+      "line_boxes": [
+        [
+          287,
+          581,
+          369.6666666666667,
+          589.6666666666666
+        ]
+      ],
+      "container": [
+        287,
+        581,
+        419,
+        596
+      ]
+    },
+    {
+      "id": "map-ids-5",
+      "kind": "text",
+      "role": "body",
+      "text": "L01 / L11",
+      "lines": [
+        "L01 / L11"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        287,
+        599,
+        342.6666666666667,
+        609.0
+      ],
+      "line_boxes": [
+        [
+          287,
+          599,
+          342.6666666666667,
+          609.0
+        ]
+      ],
+      "container": [
+        287,
+        599,
+        419,
+        614
+      ]
+    },
+    {
+      "id": "map-region-6",
+      "kind": "text",
+      "role": "body",
+      "text": "EAST ASIA",
+      "lines": [
+        "EAST ASIA"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        432,
+        581,
+        502.3333333333333,
+        589.6666666666666
+      ],
+      "line_boxes": [
+        [
+          432,
+          581,
+          502.3333333333333,
+          589.6666666666666
+        ]
+      ],
+      "container": [
+        432,
+        581,
+        564,
+        596
+      ]
+    },
+    {
+      "id": "map-ids-6",
+      "kind": "text",
+      "role": "body",
+      "text": "L03 / B12",
+      "lines": [
+        "L03 / B12"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        432,
+        599,
+        489.0,
+        609.0
+      ],
+      "line_boxes": [
+        [
+          432,
+          599,
+          489.0,
+          609.0
+        ]
+      ],
+      "container": [
+        432,
+        599,
+        564,
+        614
+      ]
+    },
+    {
+      "id": "map-region-7",
+      "kind": "text",
+      "role": "body",
+      "text": "SE ASIA",
+      "lines": [
+        "SE ASIA"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        577,
+        581,
+        629.6666666666666,
+        589.6666666666666
+      ],
+      "line_boxes": [
+        [
+          577,
+          581,
+          629.6666666666666,
+          589.6666666666666
+        ]
+      ],
+      "container": [
+        577,
+        581,
+        709,
+        596
+      ]
+    },
+    {
+      "id": "map-ids-7",
+      "kind": "text",
+      "role": "body",
+      "text": "B22 / B23",
+      "lines": [
+        "B22 / B23"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        577,
+        599,
+        635.6666666666666,
+        609.0
+      ],
+      "line_boxes": [
+        [
+          577,
+          599,
+          635.6666666666666,
+          609.0
+        ]
+      ],
+      "container": [
+        577,
+        599,
+        709,
+        614
+      ]
+    },
+    {
+      "id": "map-region-8",
+      "kind": "text",
+      "role": "body",
+      "text": "OCEANIA",
+      "lines": [
+        "OCEANIA"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        722,
+        581,
+        782.3333333333334,
+        589.6666666666666
+      ],
+      "line_boxes": [
+        [
+          722,
+          581,
+          782.3333333333334,
+          589.6666666666666
+        ]
+      ],
+      "container": [
+        722,
+        581,
+        854,
+        596
+      ]
+    },
+    {
+      "id": "map-ids-8",
+      "kind": "text",
+      "role": "body",
+      "text": "L10 / B11",
+      "lines": [
+        "L10 / B11"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        722,
+        599,
+        779.0,
+        609.0
+      ],
+      "line_boxes": [
+        [
+          722,
+          599,
+          779.0,
+          609.0
+        ]
+      ],
+      "container": [
+        722,
+        599,
+        854,
+        614
+      ]
+    },
+    {
+      "id": "map-region-9",
+      "kind": "text",
+      "role": "body",
+      "text": "GLOBAL",
+      "lines": [
+        "GLOBAL"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        867,
+        581,
+        920.3333333333334,
+        589.6666666666666
+      ],
+      "line_boxes": [
+        [
+          867,
+          581,
+          920.3333333333334,
+          589.6666666666666
+        ]
+      ],
+      "container": [
+        867,
+        581,
+        999,
+        596
+      ]
+    },
+    {
+      "id": "map-ids-9",
+      "kind": "text",
+      "role": "body",
+      "text": "B01 / B13 / B14",
+      "lines": [
+        "B01 / B13 / B14"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        867,
+        599,
+        961.0,
+        609.0
+      ],
+      "line_boxes": [
+        [
+          867,
+          599,
+          961.0,
+          609.0
+        ]
+      ],
+      "container": [
+        867,
+        599,
+        999,
+        614
+      ]
+    },
+    {
+      "id": "brief-title",
+      "kind": "text",
+      "role": "body",
+      "text": "25 BRIEFS",
+      "lines": [
+        "25 BRIEFS"
+      ],
+      "font_size_px": 18,
+      "weight": "bold",
+      "bbox": [
+        16,
+        633,
+        119.0,
+        646.6666666666666
+      ],
+      "line_boxes": [
+        [
+          16,
+          633,
+          119.0,
+          646.6666666666666
+        ]
+      ],
+      "container": [
+        16,
+        633,
+        176,
+        655
+      ]
+    },
+    {
+      "id": "verification-legend",
+      "kind": "text",
+      "role": "body",
+      "text": "CLAIM = attributed, not independently verified",
+      "lines": [
+        "CLAIM = attributed, not independently verified"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        190,
+        635,
+        471.6666666666667,
+        646.3333333333334
+      ],
+      "line_boxes": [
+        [
+          190,
+          635,
+          471.6666666666667,
+          646.3333333333334
+        ]
+      ],
+      "container": [
+        190,
+        635,
+        640,
+        651
+      ]
+    },
+    {
+      "id": "publisher-legend",
+      "kind": "text",
+      "role": "body",
+      "text": "Reuters / AP = Associated Press",
+      "lines": [
+        "Reuters / AP = Associated Press"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        676,
+        635,
+        867.3333333333334,
+        645.3333333333334
+      ],
+      "line_boxes": [
+        [
+          676,
+          635,
+          867.3333333333334,
+          645.3333333333334
+        ]
+      ],
+      "container": [
+        676,
+        635,
+        1008,
+        651
+      ]
+    },
+    {
+      "id": "B01-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B01 / Reuters",
+      "lines": [
+        "B01 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        24,
+        669,
+        115.33333333333333,
+        679.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          669,
+          115.33333333333333,
+          679.0
+        ]
+      ],
+      "container": [
+        24,
+        669,
+        200,
+        684
+      ]
+    },
+    {
+      "id": "B01-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "BITCOIN BELOW $50,000",
+      "lines": [
+        "BITCOIN BELOW",
+        "$50,000"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        24,
+        687,
+        168.0,
+        724.3333333333334
+      ],
+      "line_boxes": [
+        [
+          24,
+          687,
+          168.0,
+          700.6666666666666
+        ],
+        [
+          24,
+          708,
+          98.33333333333333,
+          724.3333333333334
+        ]
+      ],
+      "container": [
+        24,
+        687,
+        200,
+        727
+      ]
+    },
+    {
+      "id": "B02-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B02 / Reuters",
+      "lines": [
+        "B02 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        224,
+        669,
+        315.3333333333333,
+        679.0
+      ],
+      "line_boxes": [
+        [
+          224,
+          669,
+          315.3333333333333,
+          679.0
+        ]
+      ],
+      "container": [
+        224,
+        669,
+        400,
+        684
+      ]
+    },
+    {
+      "id": "B02-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "KREMLIN: TALK POSITION",
+      "lines": [
+        "KREMLIN: TALK",
+        "POSITION"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        224,
+        687,
+        360.0,
+        721.6666666666666
+      ],
+      "line_boxes": [
+        [
+          224,
+          687,
+          360.0,
+          700.0
+        ],
+        [
+          224,
+          708,
+          309.6666666666667,
+          721.6666666666666
+        ]
+      ],
+      "container": [
+        224,
+        687,
+        400,
+        727
+      ]
+    },
+    {
+      "id": "B03-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B03 / Reuters",
+      "lines": [
+        "B03 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        424,
+        669,
+        515.3333333333334,
+        679.0
+      ],
+      "line_boxes": [
+        [
+          424,
+          669,
+          515.3333333333334,
+          679.0
+        ]
+      ],
+      "container": [
+        424,
+        669,
+        600,
+        684
+      ]
+    },
+    {
+      "id": "B03-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "UAE TANKER / FIRE OUT",
+      "lines": [
+        "UAE TANKER / FIRE",
+        "OUT"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        424,
+        687,
+        594.6666666666666,
+        721.6666666666666
+      ],
+      "line_boxes": [
+        [
+          424,
+          687,
+          594.6666666666666,
+          701.6666666666666
+        ],
+        [
+          424,
+          708,
+          462.6666666666667,
+          721.6666666666666
+        ]
+      ],
+      "container": [
+        424,
+        687,
+        600,
+        727
+      ]
+    },
+    {
+      "id": "B04-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B04 / Reuters",
+      "lines": [
+        "B04 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        624,
+        669,
+        715.3333333333334,
+        679.0
+      ],
+      "line_boxes": [
+        [
+          624,
+          669,
+          715.3333333333334,
+          679.0
+        ]
+      ],
+      "container": [
+        624,
+        669,
+        800,
+        684
+      ]
+    },
+    {
+      "id": "B04-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "LEBANON: PROTESTS",
+      "lines": [
+        "LEBANON:",
+        "PROTESTS"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        624,
+        687,
+        717.6666666666666,
+        721.6666666666666
+      ],
+      "line_boxes": [
+        [
+          624,
+          687,
+          717.3333333333334,
+          700.6666666666666
+        ],
+        [
+          624,
+          708,
+          717.6666666666666,
+          721.6666666666666
+        ]
+      ],
+      "container": [
+        624,
+        687,
+        800,
+        727
+      ]
+    },
+    {
+      "id": "B05-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B05 / AP",
+      "lines": [
+        "B05 / AP"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        824,
+        669,
+        880.6666666666666,
+        679.0
+      ],
+      "line_boxes": [
+        [
+          824,
+          669,
+          880.6666666666666,
+          679.0
+        ]
+      ],
+      "container": [
+        824,
+        669,
+        1000,
+        684
+      ]
+    },
+    {
+      "id": "B05-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "SAUDI PORT / MISSILE",
+      "lines": [
+        "SAUDI PORT /",
+        "MISSILE"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        824,
+        687,
+        945.3333333333334,
+        721.6666666666666
+      ],
+      "line_boxes": [
+        [
+          824,
+          687,
+          945.3333333333334,
+          702.0
+        ],
+        [
+          824,
+          708,
+          894.3333333333334,
+          721.6666666666666
+        ]
+      ],
+      "container": [
+        824,
+        687,
+        1000,
+        727
+      ]
+    },
+    {
+      "id": "B06-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B06 / Reuters",
+      "lines": [
+        "B06 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        24,
+        735,
+        115.33333333333333,
+        745.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          735,
+          115.33333333333333,
+          745.0
+        ]
+      ],
+      "container": [
+        24,
+        735,
+        200,
+        750
+      ]
+    },
+    {
+      "id": "B06-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "ITALY: MAP ENCRYPTION",
+      "lines": [
+        "ITALY: MAP",
+        "ENCRYPTION"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        24,
+        753,
+        138.66666666666669,
+        787.6666666666666
+      ],
+      "line_boxes": [
+        [
+          24,
+          753,
+          118.0,
+          766.0
+        ],
+        [
+          24,
+          774,
+          138.66666666666669,
+          787.6666666666666
+        ]
+      ],
+      "container": [
+        24,
+        753,
+        200,
+        793
+      ]
+    },
+    {
+      "id": "B07-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B07 / Reuters",
+      "lines": [
+        "B07 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        224,
+        735,
+        315.3333333333333,
+        745.0
+      ],
+      "line_boxes": [
+        [
+          224,
+          735,
+          315.3333333333333,
+          745.0
+        ]
+      ],
+      "container": [
+        224,
+        735,
+        400,
+        750
+      ]
+    },
+    {
+      "id": "B07-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "ITALY: HEALTH MARCH",
+      "lines": [
+        "ITALY: HEALTH",
+        "MARCH"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        224,
+        753,
+        348.6666666666667,
+        787.6666666666666
+      ],
+      "line_boxes": [
+        [
+          224,
+          753,
+          348.6666666666667,
+          766.0
+        ],
+        [
+          224,
+          774,
+          289.6666666666667,
+          787.6666666666666
+        ]
+      ],
+      "container": [
+        224,
+        753,
+        400,
+        793
+      ]
+    },
+    {
+      "id": "B08-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B08 / Reuters",
+      "lines": [
+        "B08 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        424,
+        735,
+        515.3333333333334,
+        745.0
+      ],
+      "line_boxes": [
+        [
+          424,
+          735,
+          515.3333333333334,
+          745.0
+        ]
+      ],
+      "container": [
+        424,
+        735,
+        600,
+        750
+      ]
+    },
+    {
+      "id": "B08-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "BELGIUM: BUDGET TALKS",
+      "lines": [
+        "BELGIUM: BUDGET",
+        "TALKS"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        424,
+        753,
+        593.6666666666666,
+        787.6666666666666
+      ],
+      "line_boxes": [
+        [
+          424,
+          753,
+          593.6666666666666,
+          766.6666666666666
+        ],
+        [
+          424,
+          774,
+          479.6666666666667,
+          787.6666666666666
+        ]
+      ],
+      "container": [
+        424,
+        753,
+        600,
+        793
+      ]
+    },
+    {
+      "id": "B09-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B09 / Reuters",
+      "lines": [
+        "B09 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        624,
+        735,
+        715.3333333333334,
+        745.0
+      ],
+      "line_boxes": [
+        [
+          624,
+          735,
+          715.3333333333334,
+          745.0
+        ]
+      ],
+      "container": [
+        624,
+        735,
+        800,
+        750
+      ]
+    },
+    {
+      "id": "B09-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "MERCEDES: SITES SAVED",
+      "lines": [
+        "MERCEDES: SITES",
+        "SAVED"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        624,
+        753,
+        785.3333333333334,
+        787.6666666666666
+      ],
+      "line_boxes": [
+        [
+          624,
+          753,
+          785.3333333333334,
+          766.6666666666666
+        ],
+        [
+          624,
+          774,
+          684.3333333333334,
+          787.6666666666666
+        ]
+      ],
+      "container": [
+        624,
+        753,
+        800,
+        793
+      ]
+    },
+    {
+      "id": "B10-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B10 / Reuters",
+      "lines": [
+        "B10 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        824,
+        735,
+        915.3333333333334,
+        745.0
+      ],
+      "line_boxes": [
+        [
+          824,
+          735,
+          915.3333333333334,
+          745.0
+        ]
+      ],
+      "container": [
+        824,
+        735,
+        1000,
+        750
+      ]
+    },
+    {
+      "id": "B10-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "INDIA OIL: $1.79B",
+      "lines": [
+        "INDIA OIL: $1.79B"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        824,
+        753,
+        985.0,
+        769.3333333333334
+      ],
+      "line_boxes": [
+        [
+          824,
+          753,
+          985.0,
+          769.3333333333334
+        ]
+      ],
+      "container": [
+        824,
+        753,
+        1000,
+        793
+      ]
+    },
+    {
+      "id": "B11-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B11 / Reuters",
+      "lines": [
+        "B11 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        24,
+        801,
+        115.33333333333333,
+        811.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          801,
+          115.33333333333333,
+          811.0
+        ]
+      ],
+      "container": [
+        24,
+        801,
+        200,
+        816
+      ]
+    },
+    {
+      "id": "B11-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "NZ RECOUNT: LABOUR",
+      "lines": [
+        "NZ RECOUNT:",
+        "LABOUR"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        24,
+        819,
+        148.0,
+        853.6666666666666
+      ],
+      "line_boxes": [
+        [
+          24,
+          819,
+          148.0,
+          832.6666666666666
+        ],
+        [
+          24,
+          840,
+          98.66666666666667,
+          853.6666666666666
+        ]
+      ],
+      "container": [
+        24,
+        819,
+        200,
+        859
+      ]
+    },
+    {
+      "id": "B12-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B12 / Reuters",
+      "lines": [
+        "B12 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        224,
+        801,
+        315.3333333333333,
+        811.0
+      ],
+      "line_boxes": [
+        [
+          224,
+          801,
+          315.3333333333333,
+          811.0
+        ]
+      ],
+      "container": [
+        224,
+        801,
+        400,
+        816
+      ]
+    },
+    {
+      "id": "B12-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "JAPAN: \u00a53T SUPPORT",
+      "lines": [
+        "JAPAN: \u00a53T",
+        "SUPPORT"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        224,
+        819,
+        323.6666666666667,
+        853.6666666666666
+      ],
+      "line_boxes": [
+        [
+          224,
+          819,
+          323.6666666666667,
+          836.0
+        ],
+        [
+          224,
+          840,
+          307.0,
+          853.6666666666666
+        ]
+      ],
+      "container": [
+        224,
+        819,
+        400,
+        859
+      ]
+    },
+    {
+      "id": "B13-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B13 / Reuters",
+      "lines": [
+        "B13 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        424,
+        801,
+        515.3333333333334,
+        811.0
+      ],
+      "line_boxes": [
+        [
+          424,
+          801,
+          515.3333333333334,
+          811.0
+        ]
+      ],
+      "container": [
+        424,
+        801,
+        600,
+        816
+      ]
+    },
+    {
+      "id": "B13-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "BINANCE: $10M CRYPTO",
+      "lines": [
+        "BINANCE: $10M",
+        "CRYPTO"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        424,
+        819,
+        566.6666666666666,
+        853.6666666666666
+      ],
+      "line_boxes": [
+        [
+          424,
+          819,
+          566.6666666666666,
+          835.3333333333334
+        ],
+        [
+          424,
+          840,
+          495.0,
+          853.6666666666666
+        ]
+      ],
+      "container": [
+        424,
+        819,
+        600,
+        859
+      ]
+    },
+    {
+      "id": "B14-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B14 / Reuters",
+      "lines": [
+        "B14 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        624,
+        801,
+        715.3333333333334,
+        811.0
+      ],
+      "line_boxes": [
+        [
+          624,
+          801,
+          715.3333333333334,
+          811.0
+        ]
+      ],
+      "container": [
+        624,
+        801,
+        800,
+        816
+      ]
+    },
+    {
+      "id": "B14-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "AI LABS: CRYPTO SAFETY",
+      "lines": [
+        "AI LABS: CRYPTO",
+        "SAFETY"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        624,
+        819,
+        776.3333333333334,
+        853.6666666666666
+      ],
+      "line_boxes": [
+        [
+          624,
+          819,
+          776.3333333333334,
+          832.6666666666666
+        ],
+        [
+          624,
+          840,
+          692.0,
+          853.6666666666666
+        ]
+      ],
+      "container": [
+        624,
+        819,
+        800,
+        859
+      ]
+    },
+    {
+      "id": "B15-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B15 / Reuters",
+      "lines": [
+        "B15 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        824,
+        801,
+        915.3333333333334,
+        811.0
+      ],
+      "line_boxes": [
+        [
+          824,
+          801,
+          915.3333333333334,
+          811.0
+        ]
+      ],
+      "container": [
+        824,
+        801,
+        1000,
+        816
+      ]
+    },
+    {
+      "id": "B15-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "CUBA: TURTLES UNGUARDED",
+      "lines": [
+        "CUBA: TURTLES",
+        "UNGUARDED"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        824,
+        819,
+        965.0,
+        853.6666666666666
+      ],
+      "line_boxes": [
+        [
+          824,
+          819,
+          965.0,
+          832.6666666666666
+        ],
+        [
+          824,
+          840,
+          941.6666666666666,
+          853.6666666666666
+        ]
+      ],
+      "container": [
+        824,
+        819,
+        1000,
+        859
+      ]
+    },
+    {
+      "id": "B16-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B16 / Reuters",
+      "lines": [
+        "B16 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        24,
+        867,
+        115.33333333333333,
+        877.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          867,
+          115.33333333333333,
+          877.0
+        ]
+      ],
+      "container": [
+        24,
+        867,
+        200,
+        882
+      ]
+    },
+    {
+      "id": "B16-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "US DEPORTATION CASE",
+      "lines": [
+        "US DEPORTATION",
+        "CASE"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        24,
+        885,
+        180.33333333333334,
+        919.6666666666666
+      ],
+      "line_boxes": [
+        [
+          24,
+          885,
+          180.33333333333334,
+          898.6666666666666
+        ],
+        [
+          24,
+          906,
+          71.66666666666666,
+          919.6666666666666
+        ]
+      ],
+      "container": [
+        24,
+        885,
+        200,
+        925
+      ]
+    },
+    {
+      "id": "B17-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B17 / Reuters",
+      "lines": [
+        "B17 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        224,
+        867,
+        315.3333333333333,
+        877.0
+      ],
+      "line_boxes": [
+        [
+          224,
+          867,
+          315.3333333333333,
+          877.0
+        ]
+      ],
+      "container": [
+        224,
+        867,
+        400,
+        882
+      ]
+    },
+    {
+      "id": "B17-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "TESLA: 2.2M PETITION",
+      "lines": [
+        "TESLA: 2.2M",
+        "PETITION"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        224,
+        885,
+        336.6666666666667,
+        919.6666666666666
+      ],
+      "line_boxes": [
+        [
+          224,
+          885,
+          336.6666666666667,
+          898.6666666666666
+        ],
+        [
+          224,
+          906,
+          306.3333333333333,
+          919.6666666666666
+        ]
+      ],
+      "container": [
+        224,
+        885,
+        400,
+        925
+      ]
+    },
+    {
+      "id": "B18-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B18 / Reuters",
+      "lines": [
+        "B18 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        424,
+        867,
+        515.3333333333334,
+        877.0
+      ],
+      "line_boxes": [
+        [
+          424,
+          867,
+          515.3333333333334,
+          877.0
+        ]
+      ],
+      "container": [
+        424,
+        867,
+        600,
+        882
+      ]
+    },
+    {
+      "id": "B18-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "MANGIONE: 25-YEAR ASK",
+      "lines": [
+        "MANGIONE:",
+        "25-YEAR ASK"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        424,
+        885,
+        540.3333333333334,
+        919.6666666666666
+      ],
+      "line_boxes": [
+        [
+          424,
+          885,
+          529.6666666666666,
+          898.6666666666666
+        ],
+        [
+          424,
+          906,
+          540.3333333333334,
+          919.6666666666666
+        ]
+      ],
+      "container": [
+        424,
+        885,
+        600,
+        925
+      ]
+    },
+    {
+      "id": "B19-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B19 / Reuters",
+      "lines": [
+        "B19 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        624,
+        867,
+        715.3333333333334,
+        877.0
+      ],
+      "line_boxes": [
+        [
+          624,
+          867,
+          715.3333333333334,
+          877.0
+        ]
+      ],
+      "container": [
+        624,
+        867,
+        800,
+        882
+      ]
+    },
+    {
+      "id": "B19-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "AFRICA: WC PLAYOFFS",
+      "lines": [
+        "AFRICA: WC",
+        "PLAYOFFS"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        624,
+        885,
+        731.3333333333334,
+        919.6666666666666
+      ],
+      "line_boxes": [
+        [
+          624,
+          885,
+          731.3333333333334,
+          898.6666666666666
+        ],
+        [
+          624,
+          906,
+          712.3333333333334,
+          919.6666666666666
+        ]
+      ],
+      "container": [
+        624,
+        885,
+        800,
+        925
+      ]
+    },
+    {
+      "id": "B20-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B20 / Reuters",
+      "lines": [
+        "B20 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        824,
+        867,
+        915.3333333333334,
+        877.0
+      ],
+      "line_boxes": [
+        [
+          824,
+          867,
+          915.3333333333334,
+          877.0
+        ]
+      ],
+      "container": [
+        824,
+        867,
+        1000,
+        882
+      ]
+    },
+    {
+      "id": "B20-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "F1: HADJAR POLE",
+      "lines": [
+        "F1: HADJAR POLE"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        824,
+        885,
+        979.3333333333334,
+        902.0
+      ],
+      "line_boxes": [
+        [
+          824,
+          885,
+          979.3333333333334,
+          902.0
+        ]
+      ],
+      "container": [
+        824,
+        885,
+        1000,
+        925
+      ]
+    },
+    {
+      "id": "B21-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B21 / AP",
+      "lines": [
+        "B21 / AP"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        24,
+        933,
+        80.66666666666666,
+        943.0
+      ],
+      "line_boxes": [
+        [
+          24,
+          933,
+          80.66666666666666,
+          943.0
+        ]
+      ],
+      "container": [
+        24,
+        933,
+        200,
+        948
+      ]
+    },
+    {
+      "id": "B21-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "MAN UTD: PROTEST DELAY",
+      "lines": [
+        "MAN UTD:",
+        "PROTEST DELAY"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        24,
+        951,
+        170.0,
+        985.6666666666666
+      ],
+      "line_boxes": [
+        [
+          24,
+          951,
+          115.0,
+          964.3333333333334
+        ],
+        [
+          24,
+          972,
+          170.0,
+          985.6666666666666
+        ]
+      ],
+      "container": [
+        24,
+        951,
+        200,
+        991
+      ]
+    },
+    {
+      "id": "B22-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B22 / Reuters",
+      "lines": [
+        "B22 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        224,
+        933,
+        315.3333333333333,
+        943.0
+      ],
+      "line_boxes": [
+        [
+          224,
+          933,
+          315.3333333333333,
+          943.0
+        ]
+      ],
+      "container": [
+        224,
+        933,
+        400,
+        948
+      ]
+    },
+    {
+      "id": "B22-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "SINGAPORE: 2.2GW POWER",
+      "lines": [
+        "SINGAPORE:",
+        "2.2GW POWER"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        224,
+        951,
+        356.66666666666663,
+        985.6666666666666
+      ],
+      "line_boxes": [
+        [
+          224,
+          951,
+          335.3333333333333,
+          964.6666666666666
+        ],
+        [
+          224,
+          972,
+          356.66666666666663,
+          985.6666666666666
+        ]
+      ],
+      "container": [
+        224,
+        951,
+        400,
+        991
+      ]
+    },
+    {
+      "id": "B23-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B23 / Reuters",
+      "lines": [
+        "B23 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        424,
+        933,
+        515.3333333333334,
+        943.0
+      ],
+      "line_boxes": [
+        [
+          424,
+          933,
+          515.3333333333334,
+          943.0
+        ]
+      ],
+      "container": [
+        424,
+        933,
+        600,
+        948
+      ]
+    },
+    {
+      "id": "B23-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "SINGAPORE / MALAYSIA AIR",
+      "lines": [
+        "SINGAPORE /",
+        "MALAYSIA AIR"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        424,
+        951,
+        549.0,
+        985.6666666666666
+      ],
+      "line_boxes": [
+        [
+          424,
+          951,
+          541.3333333333334,
+          966.0
+        ],
+        [
+          424,
+          972,
+          549.0,
+          985.6666666666666
+        ]
+      ],
+      "container": [
+        424,
+        951,
+        600,
+        991
+      ]
+    },
+    {
+      "id": "B24-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B24 / AP",
+      "lines": [
+        "B24 / AP"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        624,
+        933,
+        680.6666666666666,
+        943.0
+      ],
+      "line_boxes": [
+        [
+          624,
+          933,
+          680.6666666666666,
+          943.0
+        ]
+      ],
+      "container": [
+        624,
+        933,
+        800,
+        948
+      ]
+    },
+    {
+      "id": "B24-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "GAZA: RAIN FLOODS TENTS",
+      "lines": [
+        "GAZA: RAIN",
+        "FLOODS TENTS"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        624,
+        951,
+        761.3333333333334,
+        985.6666666666666
+      ],
+      "line_boxes": [
+        [
+          624,
+          951,
+          729.3333333333334,
+          964.6666666666666
+        ],
+        [
+          624,
+          972,
+          761.3333333333334,
+          985.6666666666666
+        ]
+      ],
+      "container": [
+        624,
+        951,
+        800,
+        991
+      ]
+    },
+    {
+      "id": "B25-source",
+      "kind": "text",
+      "role": "publisher",
+      "text": "B25 / Reuters",
+      "lines": [
+        "B25 / Reuters"
+      ],
+      "font_size_px": 12,
+      "weight": "bold",
+      "bbox": [
+        824,
+        933,
+        915.3333333333334,
+        943.0
+      ],
+      "line_boxes": [
+        [
+          824,
+          933,
+          915.3333333333334,
+          943.0
+        ]
+      ],
+      "container": [
+        824,
+        933,
+        1000,
+        948
+      ]
+    },
+    {
+      "id": "B25-headline",
+      "kind": "text",
+      "role": "headline",
+      "text": "EU: CAR CO2 RULES",
+      "lines": [
+        "EU: CAR CO2",
+        "RULES"
+      ],
+      "font_size_px": 18,
+      "weight": "regular",
+      "bbox": [
+        824,
+        951,
+        941.6666666666666,
+        985.6666666666666
+      ],
+      "line_boxes": [
+        [
+          824,
+          951,
+          941.6666666666666,
+          964.6666666666666
+        ],
+        [
+          824,
+          972,
+          882.6666666666666,
+          985.6666666666666
+        ]
+      ],
+      "container": [
+        824,
+        951,
+        1000,
+        991
+      ]
+    },
+    {
+      "id": "footer",
+      "kind": "text",
+      "role": "body",
+      "text": "38 dated stories / 10 regions / Source URLs, support and date limits: research-ledger.json",
+      "lines": [
+        "38 dated stories / 10 regions / Source URLs, support and date limits: research-ledger.json"
+      ],
+      "font_size_px": 12,
+      "weight": "regular",
+      "bbox": [
+        16,
+        1005,
+        552.6666666666666,
+        1016.3333333333334
+      ],
+      "line_boxes": [
+        [
+          16,
+          1005,
+          552.6666666666666,
+          1016.3333333333334
+        ]
+      ],
+      "container": [
+        16,
+        1005,
+        1008,
+        1021
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "masthead",
+      "bbox": [
+        0,
+        0,
+        1024,
+        108
+      ]
+    },
+    {
+      "id": "metric-0",
+      "bbox": [
+        16,
+        115,
+        208,
+        165
+      ]
+    },
+    {
+      "id": "metric-1",
+      "bbox": [
+        216,
+        115,
+        408,
+        165
+      ]
+    },
+    {
+      "id": "metric-2",
+      "bbox": [
+        416,
+        115,
+        608,
+        165
+      ]
+    },
+    {
+      "id": "metric-3",
+      "bbox": [
+        616,
+        115,
+        808,
+        165
+      ]
+    },
+    {
+      "id": "metric-4",
+      "bbox": [
+        816,
+        115,
+        1008,
+        165
+      ]
+    },
+    {
+      "id": "L01",
+      "bbox": [
+        16,
+        178,
+        258,
+        284
+      ]
+    },
+    {
+      "id": "L02",
+      "bbox": [
+        266,
+        178,
+        508,
+        284
+      ]
+    },
+    {
+      "id": "L03",
+      "bbox": [
+        516,
+        178,
+        758,
+        284
+      ]
+    },
+    {
+      "id": "L04",
+      "bbox": [
+        766,
+        178,
+        1008,
+        284
+      ]
+    },
+    {
+      "id": "L05",
+      "bbox": [
+        16,
+        290,
+        258,
+        396
+      ]
+    },
+    {
+      "id": "L06",
+      "bbox": [
+        266,
+        290,
+        508,
+        396
+      ]
+    },
+    {
+      "id": "L07",
+      "bbox": [
+        516,
+        290,
+        758,
+        396
+      ]
+    },
+    {
+      "id": "L08",
+      "bbox": [
+        766,
+        290,
+        1008,
+        396
+      ]
+    },
+    {
+      "id": "L09",
+      "bbox": [
+        16,
+        402,
+        258,
+        508
+      ]
+    },
+    {
+      "id": "L10",
+      "bbox": [
+        266,
+        402,
+        508,
+        508
+      ]
+    },
+    {
+      "id": "L11",
+      "bbox": [
+        516,
+        402,
+        758,
+        508
+      ]
+    },
+    {
+      "id": "L12",
+      "bbox": [
+        766,
+        402,
+        1008,
+        508
+      ]
+    },
+    {
+      "id": "L13",
+      "bbox": [
+        16,
+        514,
+        258,
+        620
+      ]
+    },
+    {
+      "id": "story-map",
+      "bbox": [
+        266,
+        514,
+        1008,
+        620
+      ]
+    },
+    {
+      "id": "B01",
+      "bbox": [
+        16,
+        666,
+        208,
+        728
+      ]
+    },
+    {
+      "id": "B02",
+      "bbox": [
+        216,
+        666,
+        408,
+        728
+      ]
+    },
+    {
+      "id": "B03",
+      "bbox": [
+        416,
+        666,
+        608,
+        728
+      ]
+    },
+    {
+      "id": "B04",
+      "bbox": [
+        616,
+        666,
+        808,
+        728
+      ]
+    },
+    {
+      "id": "B05",
+      "bbox": [
+        816,
+        666,
+        1008,
+        728
+      ]
+    },
+    {
+      "id": "B06",
+      "bbox": [
+        16,
+        732,
+        208,
+        794
+      ]
+    },
+    {
+      "id": "B07",
+      "bbox": [
+        216,
+        732,
+        408,
+        794
+      ]
+    },
+    {
+      "id": "B08",
+      "bbox": [
+        416,
+        732,
+        608,
+        794
+      ]
+    },
+    {
+      "id": "B09",
+      "bbox": [
+        616,
+        732,
+        808,
+        794
+      ]
+    },
+    {
+      "id": "B10",
+      "bbox": [
+        816,
+        732,
+        1008,
+        794
+      ]
+    },
+    {
+      "id": "B11",
+      "bbox": [
+        16,
+        798,
+        208,
+        860
+      ]
+    },
+    {
+      "id": "B12",
+      "bbox": [
+        216,
+        798,
+        408,
+        860
+      ]
+    },
+    {
+      "id": "B13",
+      "bbox": [
+        416,
+        798,
+        608,
+        860
+      ]
+    },
+    {
+      "id": "B14",
+      "bbox": [
+        616,
+        798,
+        808,
+        860
+      ]
+    },
+    {
+      "id": "B15",
+      "bbox": [
+        816,
+        798,
+        1008,
+        860
+      ]
+    },
+    {
+      "id": "B16",
+      "bbox": [
+        16,
+        864,
+        208,
+        926
+      ]
+    },
+    {
+      "id": "B17",
+      "bbox": [
+        216,
+        864,
+        408,
+        926
+      ]
+    },
+    {
+      "id": "B18",
+      "bbox": [
+        416,
+        864,
+        608,
+        926
+      ]
+    },
+    {
+      "id": "B19",
+      "bbox": [
+        616,
+        864,
+        808,
+        926
+      ]
+    },
+    {
+      "id": "B20",
+      "bbox": [
+        816,
+        864,
+        1008,
+        926
+      ]
+    },
+    {
+      "id": "B21",
+      "bbox": [
+        16,
+        930,
+        208,
+        992
+      ]
+    },
+    {
+      "id": "B22",
+      "bbox": [
+        216,
+        930,
+        408,
+        992
+      ]
+    },
+    {
+      "id": "B23",
+      "bbox": [
+        416,
+        930,
+        608,
+        992
+      ]
+    },
+    {
+      "id": "B24",
+      "bbox": [
+        616,
+        930,
+        808,
+        992
+      ]
+    },
+    {
+      "id": "B25",
+      "bbox": [
+        816,
+        930,
+        1008,
+        992
+      ]
+    }
+  ],
+  "story_records": [
+    {
+      "story_id": "L01",
+      "tier": "lead",
+      "headline": "PAKISTAN / RESCUE UPDATE",
+      "headline_element": "L01-headline",
+      "crop": [
+        22,
+        214,
+        252,
+        263
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/"
+    },
+    {
+      "story_id": "L02",
+      "tier": "lead",
+      "headline": "UKRAINE STRIKES / 4 DEAD",
+      "headline_element": "L02-headline",
+      "crop": [
+        272,
+        214,
+        502,
+        263
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+    },
+    {
+      "story_id": "L03",
+      "tier": "lead",
+      "headline": "CHINA TUNNEL FIRE / 26",
+      "headline_element": "L03-headline",
+      "crop": [
+        522,
+        214,
+        752,
+        263
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/"
+    },
+    {
+      "story_id": "L04",
+      "tier": "lead",
+      "headline": "NIGERIA ATTACKS / 30+ CLAIM",
+      "headline_element": "L04-headline",
+      "crop": [
+        772,
+        214,
+        1002,
+        263
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/"
+    },
+    {
+      "story_id": "L05",
+      "tier": "lead",
+      "headline": "GAMBIA VOTES / 1.1M",
+      "headline_element": "L05-headline",
+      "crop": [
+        22,
+        326,
+        252,
+        375
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/"
+    },
+    {
+      "story_id": "L06",
+      "tier": "lead",
+      "headline": "F-16 DOWN / PILOT SAFE",
+      "headline_element": "L06-headline",
+      "crop": [
+        272,
+        326,
+        502,
+        375
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/"
+    },
+    {
+      "story_id": "L07",
+      "tier": "lead",
+      "headline": "MI6: AI / CYBER RISK",
+      "headline_element": "L07-headline",
+      "crop": [
+        522,
+        326,
+        752,
+        375
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/"
+    },
+    {
+      "story_id": "L08",
+      "tier": "lead",
+      "headline": "GERMANY: AFD BID",
+      "headline_element": "L08-headline",
+      "crop": [
+        772,
+        326,
+        1002,
+        375
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/europe/germanys-afd-push-appoint-first-ever-state-premier-saxony-anhalt-2026-12-05/"
+    },
+    {
+      "story_id": "L09",
+      "tier": "lead",
+      "headline": "DOHA FORUM / STALEMATE",
+      "headline_element": "L09-headline",
+      "crop": [
+        22,
+        438,
+        252,
+        487
+      ],
+      "publisher": "AP",
+      "source_url_in_ledger": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856"
+    },
+    {
+      "story_id": "L10",
+      "tier": "lead",
+      "headline": "AUSTRALIA HEAT / FIRE RISK",
+      "headline_element": "L10-headline",
+      "crop": [
+        272,
+        438,
+        502,
+        487
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/environment/australias-southeast-faces-high-bushfire-risk-heatwave-2026-12-05/"
+    },
+    {
+      "story_id": "L11",
+      "tier": "lead",
+      "headline": "INDIA: NARANG LEADS IOA",
+      "headline_element": "L11-headline",
+      "crop": [
+        522,
+        438,
+        752,
+        487
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/india/former-shooter-narang-becomes-indias-olympic-chief-2036-bid-gathers-pace-2026-12-05/"
+    },
+    {
+      "story_id": "L12",
+      "tier": "lead",
+      "headline": "VENEZUELA: CONVOY HIT",
+      "headline_element": "L12-headline",
+      "crop": [
+        772,
+        438,
+        1002,
+        487
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/media-telecom/convoy-venezuelan-opposition-leader-machado-targeted-with-stones-bottles-2026-12-05/"
+    },
+    {
+      "story_id": "L13",
+      "tier": "lead",
+      "headline": "EXECUTION SET / 2009 ATTACK KILLED 13",
+      "headline_element": "L13-headline",
+      "crop": [
+        22,
+        552,
+        252,
+        619
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/"
+    },
+    {
+      "story_id": "B01",
+      "tier": "brief",
+      "headline": "BITCOIN BELOW $50,000",
+      "headline_element": "B01-headline",
+      "crop": [
+        21,
+        685,
+        204,
+        728
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/"
+    },
+    {
+      "story_id": "B02",
+      "tier": "brief",
+      "headline": "KREMLIN: TALK POSITION",
+      "headline_element": "B02-headline",
+      "crop": [
+        221,
+        685,
+        404,
+        728
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/"
+    },
+    {
+      "story_id": "B03",
+      "tier": "brief",
+      "headline": "UAE TANKER / FIRE OUT",
+      "headline_element": "B03-headline",
+      "crop": [
+        421,
+        685,
+        604,
+        728
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/middle-east/tanker-struck-by-unidentified-projectile-off-uaes-fujairah-ukmto-says-2026-12-05/"
+    },
+    {
+      "story_id": "B04",
+      "tier": "brief",
+      "headline": "LEBANON: PROTESTS",
+      "headline_element": "B04-headline",
+      "crop": [
+        621,
+        685,
+        804,
+        728
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government-2026-12-05/"
+    },
+    {
+      "story_id": "B05",
+      "tier": "brief",
+      "headline": "SAUDI PORT / MISSILE",
+      "headline_element": "B05-headline",
+      "crop": [
+        821,
+        685,
+        1004,
+        728
+      ],
+      "publisher": "AP",
+      "source_url_in_ledger": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+    },
+    {
+      "story_id": "B06",
+      "tier": "brief",
+      "headline": "ITALY: MAP ENCRYPTION",
+      "headline_element": "B06-headline",
+      "crop": [
+        21,
+        751,
+        204,
+        794
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+    },
+    {
+      "story_id": "B07",
+      "tier": "brief",
+      "headline": "ITALY: HEALTH MARCH",
+      "headline_element": "B07-headline",
+      "crop": [
+        221,
+        751,
+        404,
+        794
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/world-at-work/italian-health-workers-protest-over-funding-cuts-staff-shortages-2026-12-05/"
+    },
+    {
+      "story_id": "B08",
+      "tier": "brief",
+      "headline": "BELGIUM: BUDGET TALKS",
+      "headline_element": "B08-headline",
+      "crop": [
+        421,
+        751,
+        604,
+        794
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/"
+    },
+    {
+      "story_id": "B09",
+      "tier": "brief",
+      "headline": "MERCEDES: SITES SAVED",
+      "headline_element": "B09-headline",
+      "crop": [
+        621,
+        751,
+        804,
+        794
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
+    },
+    {
+      "story_id": "B10",
+      "tier": "brief",
+      "headline": "INDIA OIL: $1.79B",
+      "headline_element": "B10-headline",
+      "crop": [
+        821,
+        751,
+        1004,
+        794
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/india/indias-ioc-approves-18-billion-green-ammonia-petrochemical-projects-2026-12-05/"
+    },
+    {
+      "story_id": "B11",
+      "tier": "brief",
+      "headline": "NZ RECOUNT: LABOUR",
+      "headline_element": "B11-headline",
+      "crop": [
+        21,
+        817,
+        204,
+        860
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/asia-pacific/recount-confirms-labour-winner-tightly-contested-nz-electorate-2026-12-05/"
+    },
+    {
+      "story_id": "B12",
+      "tier": "brief",
+      "headline": "JAPAN: \u00a53T SUPPORT",
+      "headline_element": "B12-headline",
+      "crop": [
+        221,
+        817,
+        404,
+        860
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/"
+    },
+    {
+      "story_id": "B13",
+      "tier": "brief",
+      "headline": "BINANCE: $10M CRYPTO",
+      "headline_element": "B13-headline",
+      "crop": [
+        421,
+        817,
+        604,
+        860
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-for-ai-driven-encryption-threats-2026-12-05/"
+    },
+    {
+      "story_id": "B14",
+      "tier": "brief",
+      "headline": "AI LABS: CRYPTO SAFETY",
+      "headline_element": "B14-headline",
+      "crop": [
+        621,
+        817,
+        804,
+        860
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+    },
+    {
+      "story_id": "B15",
+      "tier": "brief",
+      "headline": "CUBA: TURTLES UNGUARDED",
+      "headline_element": "B15-headline",
+      "crop": [
+        821,
+        817,
+        1004,
+        860
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/environment/crisis-bites-cubas-endangered-sea-turtles-fend-themselves-2026-12-05/"
+    },
+    {
+      "story_id": "B16",
+      "tier": "brief",
+      "headline": "US DEPORTATION CASE",
+      "headline_element": "B16-headline",
+      "crop": [
+        21,
+        883,
+        204,
+        926
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/legal/government/ghanaian-womans-ordeal-shows-stakes-us-supreme-court-deportation-clash-2026-12-05/"
+    },
+    {
+      "story_id": "B17",
+      "tier": "brief",
+      "headline": "TESLA: 2.2M PETITION",
+      "headline_element": "B17-headline",
+      "crop": [
+        221,
+        883,
+        404,
+        926
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+    },
+    {
+      "story_id": "B18",
+      "tier": "brief",
+      "headline": "MANGIONE: 25-YEAR ASK",
+      "headline_element": "B18-headline",
+      "crop": [
+        421,
+        883,
+        604,
+        926
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/legal/government/luigi-mangione-suggests-25-year-sentence-health-insurance-ceo-killing-2026-12-05/"
+    },
+    {
+      "story_id": "B19",
+      "tier": "brief",
+      "headline": "AFRICA: WC PLAYOFFS",
+      "headline_element": "B19-headline",
+      "crop": [
+        621,
+        883,
+        804,
+        926
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/sports/soccer/ghana-south-africa-edge-closer-2027-womens-world-cup-spot-2026-12-05/"
+    },
+    {
+      "story_id": "B20",
+      "tier": "brief",
+      "headline": "F1: HADJAR POLE",
+      "headline_element": "B20-headline",
+      "crop": [
+        821,
+        883,
+        1004,
+        926
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/sports/formula1/hadjar-takes-first-f1-pole-last-race-season-2026-12-05/"
+    },
+    {
+      "story_id": "B21",
+      "tier": "brief",
+      "headline": "MAN UTD: PROTEST DELAY",
+      "headline_element": "B21-headline",
+      "crop": [
+        21,
+        949,
+        204,
+        992
+      ],
+      "publisher": "AP",
+      "source_url_in_ledger": "https://www.the-journal.com/associated-press/?q&start=990"
+    },
+    {
+      "story_id": "B22",
+      "tier": "brief",
+      "headline": "SINGAPORE: 2.2GW POWER",
+      "headline_element": "B22-headline",
+      "crop": [
+        221,
+        949,
+        404,
+        992
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/"
+    },
+    {
+      "story_id": "B23",
+      "tier": "brief",
+      "headline": "SINGAPORE / MALAYSIA AIR",
+      "headline_element": "B23-headline",
+      "crop": [
+        421,
+        949,
+        604,
+        992
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/"
+    },
+    {
+      "story_id": "B24",
+      "tier": "brief",
+      "headline": "GAZA: RAIN FLOODS TENTS",
+      "headline_element": "B24-headline",
+      "crop": [
+        621,
+        949,
+        804,
+        992
+      ],
+      "publisher": "AP",
+      "source_url_in_ledger": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+    },
+    {
+      "story_id": "B25",
+      "tier": "brief",
+      "headline": "EU: CAR CO2 RULES",
+      "headline_element": "B25-headline",
+      "crop": [
+        821,
+        949,
+        1004,
+        992
+      ],
+      "publisher": "Reuters",
+      "source_url_in_ledger": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/"
+    }
+  ],
+  "scene_records": [
+    {
+      "story_id": "L01",
+      "description": "Mine terraces, camp and workers following a rescue route",
+      "container": [
+        24,
+        185,
+        66,
+        215
+      ],
+      "primitives": [
+        {
+          "kind": "polygon",
+          "bbox": [
+            26,
+            188,
+            44,
+            204
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            29.5,
+            198.5,
+            38.5,
+            199.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            32.5,
+            193.5,
+            37.5,
+            194.5
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            41,
+            195,
+            54,
+            204
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            40,
+            189,
+            55,
+            195
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            46,
+            198,
+            49,
+            204
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            56,
+            196,
+            59,
+            199
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            56.833333333333336,
+            199.33333333333334,
+            58.166666666666664,
+            205.66666666666666
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            54.5,
+            201.5,
+            60.5,
+            202.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            54.5,
+            204.5,
+            58.0,
+            208.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            57.0,
+            204.5,
+            60.5,
+            208.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            48,
+            201,
+            51,
+            204
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            48.833333333333336,
+            204.33333333333334,
+            50.166666666666664,
+            210.66666666666666
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            46.5,
+            206.5,
+            52.5,
+            207.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            46.5,
+            209.5,
+            50.0,
+            213.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            49.0,
+            209.5,
+            52.5,
+            213.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            26.333333333333332,
+            207.33333333333334,
+            43.666666666666664,
+            211.66666666666666
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            41,
+            207,
+            45,
+            212
+          ]
+        }
+      ],
+      "primitive_count": 18,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L02",
+      "description": "Missile over damaged apartments and a closed crossing",
+      "container": [
+        274,
+        185,
+        316,
+        215
+      ],
+      "primitives": [
+        {
+          "kind": "polygon",
+          "bbox": [
+            276,
+            193,
+            286,
+            209
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            289,
+            192,
+            299,
+            209
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            279,
+            199,
+            281,
+            201
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            279,
+            204,
+            281,
+            206
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            292,
+            195,
+            294,
+            197
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            295,
+            200,
+            297,
+            202
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            299.0,
+            186.0,
+            308.0,
+            196.0
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            298,
+            192,
+            304,
+            198
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            275.5,
+            211.5,
+            313.5,
+            212.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            302.1666666666667,
+            204.16666666666666,
+            311.8333333333333,
+            210.83333333333334
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            302.1666666666667,
+            204.16666666666666,
+            311.8333333333333,
+            210.83333333333334
+          ]
+        }
+      ],
+      "primitive_count": 11,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L03",
+      "description": "Truck and trapped vehicle at a smoky tunnel mouth",
+      "container": [
+        524,
+        185,
+        566,
+        215
+      ],
+      "primitives": [
+        {
+          "kind": "polygon",
+          "bbox": [
+            526,
+            187,
+            564,
+            211
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            530,
+            193,
+            560,
+            211
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            533,
+            203,
+            547,
+            210
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            534,
+            200,
+            541,
+            205
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            535,
+            209,
+            538,
+            212
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            544,
+            209,
+            547,
+            212
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            551,
+            206,
+            557,
+            211
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            543,
+            194,
+            554,
+            205
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            548,
+            188,
+            553,
+            192
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            554,
+            189,
+            559,
+            193
+          ]
+        }
+      ],
+      "primitive_count": 10,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L04",
+      "description": "Village houses, fire and residents leaving the buildings",
+      "container": [
+        774,
+        185,
+        816,
+        215
+      ],
+      "primitives": [
+        {
+          "kind": "rect",
+          "bbox": [
+            776,
+            197,
+            785,
+            206
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            775,
+            192,
+            786,
+            197
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            780,
+            201,
+            782,
+            206
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            789,
+            195,
+            798,
+            204
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            788,
+            190,
+            799,
+            195
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            793,
+            199,
+            795,
+            204
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            803,
+            198,
+            812,
+            207
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            802,
+            193,
+            813,
+            198
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            807,
+            202,
+            809,
+            207
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            788,
+            186,
+            798,
+            194
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            781,
+            200,
+            784,
+            203
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            781.8333333333334,
+            203.33333333333334,
+            783.1666666666666,
+            209.66666666666666
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            779.5,
+            205.5,
+            785.5,
+            206.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            779.5,
+            208.5,
+            783.0,
+            212.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            782.0,
+            208.5,
+            785.5,
+            212.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            804,
+            201,
+            807,
+            204
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            804.8333333333334,
+            204.33333333333334,
+            806.1666666666666,
+            210.66666666666666
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            802.5,
+            206.5,
+            808.5,
+            207.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            802.5,
+            209.5,
+            806.0,
+            213.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            805.0,
+            209.5,
+            808.5,
+            213.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            788.5,
+            211.5,
+            800.5,
+            212.5
+          ]
+        }
+      ],
+      "primitive_count": 21,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L05",
+      "description": "Voters queuing beside a ballot box and a ballot being cast",
+      "container": [
+        24,
+        297,
+        66,
+        327
+      ],
+      "primitives": [
+        {
+          "kind": "ellipse",
+          "bbox": [
+            28,
+            308,
+            31,
+            311
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            28.833333333333332,
+            311.3333333333333,
+            30.166666666666668,
+            317.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            26.5,
+            313.5,
+            32.5,
+            314.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            26.5,
+            316.5,
+            30.0,
+            320.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            29.0,
+            316.5,
+            32.5,
+            320.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            37,
+            308,
+            40,
+            311
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            37.833333333333336,
+            311.3333333333333,
+            39.166666666666664,
+            317.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            35.5,
+            313.5,
+            41.5,
+            314.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            35.5,
+            316.5,
+            39.0,
+            320.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            38.0,
+            316.5,
+            41.5,
+            320.5
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            47,
+            311,
+            63,
+            324
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            46,
+            307,
+            64,
+            311
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            52,
+            311,
+            59,
+            313
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            49,
+            300,
+            59,
+            309
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            51.5,
+            302.5,
+            57.5,
+            306.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            25.5,
+            324.5,
+            64.5,
+            325.5
+          ]
+        }
+      ],
+      "primitive_count": 16,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L06",
+      "description": "Descending F-16, parachute and rescue boat on the sea",
+      "container": [
+        274,
+        297,
+        316,
+        327
+      ],
+      "primitives": [
+        {
+          "kind": "polygon",
+          "bbox": [
+            276,
+            306,
+            295,
+            316
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            302,
+            299,
+            312,
+            304
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            301.5,
+            302.5,
+            312.5,
+            309.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            306,
+            308,
+            308,
+            311
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            299,
+            317,
+            314,
+            322
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            304,
+            314,
+            309,
+            317
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            275.5,
+            321.5,
+            314.5,
+            325.5
+          ]
+        }
+      ],
+      "primitive_count": 7,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L07",
+      "description": "Speaker at a lectern beside a branching cyber network",
+      "container": [
+        524,
+        297,
+        566,
+        327
+      ],
+      "primitives": [
+        {
+          "kind": "ellipse",
+          "bbox": [
+            531,
+            300,
+            534,
+            303
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            531.8333333333334,
+            303.3333333333333,
+            533.1666666666666,
+            309.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            529.5,
+            305.5,
+            535.5,
+            306.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            529.5,
+            308.5,
+            533.0,
+            312.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            532.0,
+            308.5,
+            535.5,
+            312.5
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            527,
+            310,
+            542,
+            323
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            532,
+            314,
+            537,
+            318
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            544.5,
+            301.5,
+            549.5,
+            311.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            547,
+            300,
+            551,
+            304
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            544.5,
+            306.5,
+            561.5,
+            311.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            559,
+            305,
+            563,
+            309
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            544.5,
+            310.5,
+            553.5,
+            319.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            551,
+            317,
+            555,
+            321
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            542,
+            308,
+            548,
+            314
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            554.3333333333334,
+            299.3333333333333,
+            557.6666666666666,
+            304.6666666666667
+          ]
+        }
+      ],
+      "primitive_count": 15,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L08",
+      "description": "State parliament, lectern and a row with three empty seats",
+      "container": [
+        774,
+        297,
+        816,
+        327
+      ],
+      "primitives": [
+        {
+          "kind": "polygon",
+          "bbox": [
+            776,
+            299,
+            806,
+            307
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            777,
+            307,
+            806,
+            309
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            780,
+            311,
+            783,
+            319
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            789,
+            311,
+            792,
+            319
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            798,
+            311,
+            801,
+            319
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            776,
+            321,
+            800,
+            323
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            808,
+            307,
+            811,
+            310
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            808.8333333333334,
+            310.3333333333333,
+            810.1666666666666,
+            316.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            806.5,
+            312.5,
+            812.5,
+            313.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            806.5,
+            315.5,
+            810.0,
+            319.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            809.0,
+            315.5,
+            812.5,
+            319.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            778.5,
+            321.5,
+            783.5,
+            325.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            785.5,
+            321.5,
+            790.5,
+            325.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            792.5,
+            321.5,
+            797.5,
+            325.5
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            805,
+            317,
+            814,
+            324
+          ]
+        }
+      ],
+      "primitive_count": 15,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L09",
+      "description": "Two delegates across a divided table below a Doha skyline",
+      "container": [
+        24,
+        409,
+        66,
+        439
+      ],
+      "primitives": [
+        {
+          "kind": "polygon",
+          "bbox": [
+            28,
+            413,
+            33,
+            419
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            37,
+            410,
+            42,
+            419
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            48,
+            412,
+            53,
+            419
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            58,
+            414,
+            63,
+            419
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            28,
+            422,
+            31,
+            425
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            28.833333333333332,
+            425.3333333333333,
+            30.166666666666668,
+            431.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            26.5,
+            427.5,
+            32.5,
+            428.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            26.5,
+            430.5,
+            30.0,
+            434.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            29.0,
+            430.5,
+            32.5,
+            434.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            56,
+            422,
+            59,
+            425
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            56.833333333333336,
+            425.3333333333333,
+            58.166666666666664,
+            431.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            54.5,
+            427.5,
+            60.5,
+            428.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            54.5,
+            430.5,
+            58.0,
+            434.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            57.0,
+            430.5,
+            60.5,
+            434.5
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            36,
+            428,
+            43,
+            431
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            47,
+            428,
+            54,
+            431
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            38.5,
+            431.5,
+            39.5,
+            437.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            49.5,
+            431.5,
+            50.5,
+            437.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            43.5,
+            422.5,
+            46.5,
+            434.5
+          ]
+        }
+      ],
+      "primitive_count": 19,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L10",
+      "description": "Thermometer, sun, dry hillside and fire-danger warning sign",
+      "container": [
+        274,
+        409,
+        316,
+        439
+      ],
+      "primitives": [
+        {
+          "kind": "ellipse",
+          "bbox": [
+            303,
+            411,
+            312,
+            420
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            276,
+            425,
+            314,
+            437
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            280,
+            413,
+            284,
+            430
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            278,
+            427,
+            286,
+            435
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            281,
+            416,
+            283,
+            431
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            286,
+            415,
+            297,
+            426
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            290.5,
+            418.5,
+            291.5,
+            422.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            290.5,
+            423,
+            291.5,
+            424
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            302.5,
+            425.5,
+            303.5,
+            435.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            298.5,
+            425.5,
+            307.5,
+            431.5
+          ]
+        }
+      ],
+      "primitive_count": 10,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L11",
+      "description": "Medal-winning shooter motif, target and leadership podium",
+      "container": [
+        524,
+        409,
+        566,
+        439
+      ],
+      "primitives": [
+        {
+          "kind": "ellipse",
+          "bbox": [
+            526,
+            412,
+            539,
+            425
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            529,
+            415,
+            536,
+            422
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            531,
+            417,
+            534,
+            420
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            549,
+            411,
+            552,
+            414
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            549.8333333333334,
+            414.3333333333333,
+            551.1666666666666,
+            420.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            547.5,
+            416.5,
+            553.5,
+            417.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            547.5,
+            419.5,
+            551.0,
+            423.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            550.0,
+            419.5,
+            553.5,
+            423.5
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            545,
+            424,
+            563,
+            436
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            551,
+            428,
+            557,
+            432
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            534,
+            421,
+            543,
+            430
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            535,
+            429,
+            543,
+            437
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            538,
+            432,
+            540,
+            434
+          ]
+        }
+      ],
+      "primitive_count": 13,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L12",
+      "description": "Convoy car passing people and airborne stones",
+      "container": [
+        774,
+        409,
+        816,
+        439
+      ],
+      "primitives": [
+        {
+          "kind": "ellipse",
+          "bbox": [
+            777,
+            411,
+            780,
+            414
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            777.8333333333334,
+            414.3333333333333,
+            779.1666666666666,
+            420.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            775.5,
+            416.5,
+            781.5,
+            417.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            775.5,
+            419.5,
+            779.0,
+            423.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            778.0,
+            419.5,
+            781.5,
+            423.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            806,
+            410,
+            809,
+            413
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            806.8333333333334,
+            413.3333333333333,
+            808.1666666666666,
+            419.6666666666667
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            804.5,
+            415.5,
+            810.5,
+            416.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            804.5,
+            418.5,
+            808.0,
+            422.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            807.0,
+            418.5,
+            810.5,
+            422.5
+          ]
+        },
+        {
+          "kind": "polygon",
+          "bbox": [
+            777,
+            423,
+            813,
+            434
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            784,
+            425,
+            799,
+            429
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            782,
+            432,
+            787,
+            437
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            803,
+            432,
+            808,
+            437
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            790,
+            414,
+            793,
+            416
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            797,
+            418,
+            800,
+            420
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            803,
+            413,
+            806,
+            415
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            785.5,
+            411.5,
+            789.5,
+            414.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            798.5,
+            414.5,
+            801.5,
+            416.5
+          ]
+        }
+      ],
+      "primitive_count": 19,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    },
+    {
+      "story_id": "L13",
+      "description": "Military-base gate, empty chair, paperwork and preparation clock",
+      "container": [
+        24,
+        521,
+        66,
+        551
+      ],
+      "primitives": [
+        {
+          "kind": "rect",
+          "bbox": [
+            26,
+            533,
+            29,
+            548
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            42,
+            533,
+            45,
+            548
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            26,
+            530,
+            45,
+            533
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            29.5,
+            536.5,
+            41.5,
+            537.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            29.5,
+            541.5,
+            41.5,
+            542.5
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            52,
+            523,
+            63,
+            534
+          ]
+        },
+        {
+          "kind": "ellipse",
+          "bbox": [
+            53,
+            524,
+            62,
+            533
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            57.0,
+            525.5,
+            60.5,
+            530.5
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            50,
+            540,
+            56,
+            542
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            50,
+            536,
+            52,
+            541
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            49.5,
+            542.5,
+            50.5,
+            548.5
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            55.5,
+            542.5,
+            56.5,
+            548.5
+          ]
+        },
+        {
+          "kind": "rect",
+          "bbox": [
+            59,
+            539,
+            64,
+            547
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            59.666666666666664,
+            541.6666666666666,
+            63.333333333333336,
+            542.3333333333334
+          ]
+        },
+        {
+          "kind": "line",
+          "bbox": [
+            59.666666666666664,
+            544.6666666666666,
+            63.333333333333336,
+            545.3333333333334
+          ]
+        }
+      ],
+      "primitive_count": 15,
+      "bounds_failure_count": 0,
+      "documentary_reconstruction": false
+    }
+  ],
+  "bounds_failures": [],
+  "element_collisions": [],
+  "region_collisions": [],
+  "no_clipping": true,
+  "no_overlaps": true,
+  "no_text_truncation": true,
+  "headline_ids_preserved": true,
+  "font_files": {
+    "regular": {
+      "filename": "DejaVuSans.ttf",
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280"
+    },
+    "bold": {
+      "filename": "DejaVuSans-Bold.ttf",
+      "sha256": "5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895"
+    }
+  },
+  "ledger_sha256": "0a0e239f6ccfa2c9f45caef5189073033b8c771d0c8cbd2b305d61874e4717bd"
+}

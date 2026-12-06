@@ -1,0 +1,1292 @@
+{
+  "campaign": "news-image-20261205",
+  "coverage_date": "2026-12-05",
+  "date_basis": "event occurred or was first reported on 5 Dec 2026 in a stated publisher date/time basis; uncertain dates were rejected",
+  "accepted_story_count": 38,
+  "lead_count": 13,
+  "brief_count": 25,
+  "regions": [
+    "Africa",
+    "East Asia",
+    "Europe",
+    "Global",
+    "Latin America/Caribbean",
+    "Middle East",
+    "North America",
+    "Oceania",
+    "South Asia",
+    "Southeast Asia"
+  ],
+  "beats": [
+    "climate/industry",
+    "climate/weather",
+    "conflict/security",
+    "diplomacy/conflict",
+    "diplomacy/humanitarian",
+    "disaster/transport",
+    "economy/social policy",
+    "elections/democracy",
+    "energy/climate",
+    "energy/industry",
+    "environment",
+    "health/labor",
+    "humanitarian/weather",
+    "industry/labor",
+    "law/justice",
+    "law/migration",
+    "maritime/security",
+    "politics/economy",
+    "politics/security",
+    "sport",
+    "sport/governance",
+    "sport/society",
+    "technology/cyber",
+    "technology/finance",
+    "transport/business",
+    "transport/regulation"
+  ],
+  "stories": [
+    {
+      "story_id": "L01",
+      "tier": "lead",
+      "headline": "Pakistan reports 950 rescued on 5 December after the 4 December Reko Diq camp attack",
+      "image_headline": "PAKISTAN / RESCUE UPDATE",
+      "image_fact": "4 Dec attack / 5 Dec rescue",
+      "region": "South Asia",
+      "beat": "conflict/security",
+      "event_at": "2026-12-04",
+      "first_report_at": "2026-12-04",
+      "qualifying_update_at": "2026-12-05",
+      "published_at": "2026-12-04",
+      "updated_at": "2026-12-05",
+      "published_timezone": "publisher calendar dates; exact original publication/update times unverified",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+      "source_urls": [
+        "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+        "https://english.aawsat.com/world/5349292-pakistani-official-says-5-killed-balochistan-mine-camp-attack-about-two-dozen-still"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 report says security forces launched an operation and hostages included foreign nationals.",
+        "AP search result: Dec 5 update says four civilians and one security member were killed and about two dozen people were still hostage.",
+        "Continuation direct fetch: AP text carried by Asharq Al Awsat at 11:16, 5 December 2026 quotes Bugti saying security forces rescued 950 people. This verifies a new rescue update, not a new 5 December attack. Original Reuters fetch was denied (401/403); original publication and attack dates follow the campaign correction and retained 4 December source URL, not independently recovered full text."
+      ],
+      "concise_fact": "The attack and initial reporting belong to 4 December. In the 5 December rescue update, Bugti said 950 people were rescued while about two dozen remained hostage; casualty claims were attributed to officials.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP via Asharq Al Awsat",
+          "url": "https://english.aawsat.com/world/5349292-pakistani-official-says-5-killed-balochistan-mine-camp-attack-about-two-dozen-still",
+          "kind": "directly retrieved syndication of the same AP rescue report; not another independent source"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted only for the new 5 December rescue update; neither the attack nor its initial reporting is dated 5 December. Original exact timestamps remain unverified; AP syndication supplies article-level rescue evidence.",
+      "why_it_matters": "A major mining project became a security and investment risk in a volatile province."
+    },
+    {
+      "story_id": "L02",
+      "tier": "lead",
+      "headline": "Russian attacks kill people in Ukraine and hit Kyiv and Kaniv",
+      "image_headline": "UKRAINE STRIKES / 4 DEAD",
+      "image_fact": "25 missiles / 123 drones reported",
+      "region": "Europe",
+      "beat": "conflict/security",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 dateline reports four killed and the Kaniv dam road closed.",
+        "AP search result: Dec 5 update reports the Kyiv attack killed two and wounded at least 17 in an earlier count."
+      ],
+      "concise_fact": "President Volodymyr Zelenskiy said four people were killed; he reported 25 cruise missiles and 123 long-range drones, while Kaniv's dam crossing was closed.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/21e5dbd1accf1235548f3487fea4590b",
+          "kind": "independent report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The strikes mixed civilian deaths with pressure on critical infrastructure and the prospect of talks."
+    },
+    {
+      "story_id": "L03",
+      "tier": "lead",
+      "headline": "Truck fire in China's Fujian highway tunnel kills 26",
+      "image_headline": "CHINA TUNNEL FIRE / 26",
+      "image_fact": "First reported 5 Dec; CCTV: 26",
+      "region": "East Asia",
+      "beat": "disaster/transport",
+      "event_at": "2026-12-04 late local",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 report attributes 26 deaths to CCTV and quotes the Fuding emergency bureau.",
+        "AP search result: Dec 5 update independently reports a truck fire trapped vehicles and killed 26."
+      ],
+      "concise_fact": "A semi-trailer caught fire in Jikeng Tunnel, trapping vehicles and people; state media reported 26 deaths and the driver was detained.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/087df308d73958ecebf6ac71479e2f51",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP via Arab News",
+          "url": "https://www.arabnews.com/world/fire-breaks-out-in-chinese-traffic-tunnel-killing-26-3015315",
+          "kind": "directly retrieved AP syndication; Saturday reporting, not a separate independent source"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The disaster exposed the human cost of a tunnel fire and triggered traffic control and investigation."
+    },
+    {
+      "story_id": "L04",
+      "tier": "lead",
+      "headline": "Youth group claims at least 30 killed in Nigeria's Plateau villages, Reuters reports",
+      "image_headline": "NIGERIA ATTACKS / 30+ CLAIM",
+      "image_fact": "Youth group via Reuters; unverified",
+      "provenance_level": "single_report_no_direct_primary",
+      "provenance_note": "Reuters' attributed youth-group count is retained from campaign search evidence. No directly verified primary count or independent corroboration. The unsupported AFP listing claimed 50+ over two days; it is not equivalent corroboration and is removed as support. Arab News world page fetched in this continuation did not expose that article. Reuters full-text fetch failed (401).",
+      "removed_supports": [{"publisher": "Arab News / AFP", "url": "https://www.arabnews.com/world", "claim": "50+ over two days", "reason": "Homepage listing only; no relevant article URL verified. Do not use this disputed count as corroboration of Reuters' 30+ youth-group claim."}],
+      "region": "Africa",
+      "beat": "conflict/security",
+      "event_at": "2026-12-04 to 2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 Abuja report gives the 30-death toll and quotes the youth group and state government.",
+        "Historical Arab News search listing claimed AFP 50+ over two days, versus Reuters' youth-group 30+. Removed as unsupported article-level evidence in this continuation; the claims differ in scope and count."
+      ],
+      "concise_fact": "A youth group said at least 30 people were killed and houses and churches burned in several Plateau villages; state authorities confirmed loss of life without giving a toll.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/",
+          "kind": "independent report"
+        }
+      ],
+      "acceptance_rejection_reason": "Retained as an attributed 5 December Reuters report from the inherited campaign evidence, not a verified death toll. Image explicitly says CLAIM and attributes the youth group via Reuters. Unsupported AFP support removed and provenance downgraded.",
+      "why_it_matters": "The violence underlined recurring land, ethnic and religious tensions in Nigeria's Middle Belt."
+    },
+    {
+      "story_id": "L05",
+      "tier": "lead",
+      "headline": "Gambians vote as President Adama Barrow seeks a third term",
+      "image_headline": "GAMBIA VOTES / 1.1M",
+      "image_fact": "Seven candidates; third-term bid",
+      "region": "Africa",
+      "beat": "elections/democracy",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 Banjul report gives the polling hours, registered-voter count and candidates.",
+        "Arab News search result: Dec 5 world page independently lists the Gambian presidential poll."
+      ],
+      "concise_fact": "More than 1.1 million registered voters were due to choose among seven candidates; the election came amid cost-of-living concerns and irregular migration to the Canary Islands.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "Arab News / AFP",
+          "url": "https://www.arabnews.com/world",
+          "kind": "independent listing"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The ballot tested democratic promises, jobs policy and the region's migration pressures."
+    },
+    {
+      "story_id": "L06",
+      "tier": "lead",
+      "headline": "US F-16 pilot rescued after jet goes down near the Strait of Hormuz",
+      "image_headline": "F-16 DOWN / PILOT SAFE",
+      "image_fact": "First reported 5 Dec: dispute",
+      "first_report_scope": "The new friendly-fire/retraction account, not the crash itself. A 4 December Reuters crash report was already recorded in tools/source_capture.py. The image's first-reported label qualifies the dispute account.",
+      "qualifying_update_at": "2026-12-05",
+      "region": "Middle East",
+      "beat": "conflict/security",
+      "event_at": "2026-12-04 local",
+      "first_report_at": "2026-12-04",
+      "qualifying_account_first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 report carries the Iranian friendly-fire account and the US good-condition statement.",
+        "AP search result: Dec 5 Mideast roundup reports CENTCOM said the pilot was rescued and the cause was under investigation.",
+        "Continuation Q06 returned the exact Reuters f-16 article URL (the inherited f16 spelling was not the returned URL). Its snippet says Dec 5 and Iran's military said on Saturday that Friday's jet crash was friendly fire. Full-text direct fetch returned 401; new-account qualification is supported by the Reuters search excerpt, not full-text recovery."
+      ],
+      "concise_fact": "A US pilot was rescued after ejecting near Oman; Iran later blamed friendly fire and Mehr retracted an earlier claim that Iranian air defenses had downed the jet.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+          "kind": "independent report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted for the new cause-dispute account first reported 5 December, not for a crash first reported that day; the crash and earlier report belong to 4 December.",
+      "why_it_matters": "Conflicting accounts around a US aircraft added escalation risk around a strategic waterway."
+    },
+    {
+      "story_id": "L07",
+      "tier": "lead",
+      "headline": "MI6 chief warns AI could accelerate conflict and cyber disruption",
+      "image_headline": "MI6: AI / CYBER RISK",
+      "image_fact": "AI escalation and disruption",
+      "region": "Europe",
+      "beat": "technology/cyber",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 Doha report quotes the MI6 chief on AI, Russia and 1.6 million casualties.",
+        "AP search result: Dec 5 update from the Doha Forum independently reports her warning of catastrophic AI risks and broad cyber disruption."
+      ],
+      "concise_fact": "Blaise Metreweli warned of potentially catastrophic AI risks and said Russia had suffered about 1.6 million casualties, while saying major conflict was not inevitable.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/0bed11c8e8a1962f0fe7afad612bf75e",
+          "kind": "independent report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The warning connected frontier technology, information warfare, cyber risk and the Ukraine conflict."
+    },
+    {
+      "story_id": "L08",
+      "tier": "lead",
+      "headline": "Germany's AfD pushes to install its first state premier in Saxony-Anhalt",
+      "image_headline": "GERMANY: AFD BID",
+      "image_fact": "Three seats short of a majority",
+      "region": "Europe",
+      "beat": "elections/democracy",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/germanys-afd-push-appoint-first-ever-state-premier-saxony-anhalt-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/germanys-afd-push-appoint-first-ever-state-premier-saxony-anhalt-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 Berlin report describes the planned vote, seat gap and political significance.",
+        "Arab News search result: Dec 5 world page lists Reuters coverage of the AfD push."
+      ],
+      "concise_fact": "The AfD planned to put forward 36-year-old Ulrich Siegmund for a Tuesday vote; it was three seats short of an absolute majority.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/europe/germanys-afd-push-appoint-first-ever-state-premier-saxony-anhalt-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.com/world",
+          "kind": "independent listing"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "A possible first AfD state premier would mark a major shift in German and European politics."
+    },
+    {
+      "story_id": "L09",
+      "tier": "lead",
+      "headline": "Doha Forum leaders warn of a stalemate in the US-Iran war and Gaza crisis",
+      "image_headline": "DOHA FORUM / STALEMATE",
+      "image_fact": "Mediators warn of deadlock",
+      "region": "Middle East",
+      "beat": "diplomacy/humanitarian",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "AP",
+      "source_url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
+      "source_urls": [
+        "https://apnews.com/article/1923daae07f4336cf22c9d811961d856"
+      ],
+      "date_evidence": [
+        "AP search result: Dec 5 Doha report quotes the Qatari prime minister and Ant\u00f3nio Guterres.",
+        "AP Mideast roundup search result: Dec 5 independently summarizes the same forum and Gaza storm conditions; claims are attributed."
+      ],
+      "concise_fact": "Qatar's prime minister said mediation faced major challenges; leaders criticized the lack of an exit strategy and Israel's conduct in Gaza.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/1923daae07f4336cf22c9d811961d856",
+          "kind": "on-scene report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+          "kind": "separate AP roundup"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The forum made diplomatic deadlock and Gaza's humanitarian conditions a central global story."
+    },
+    {
+      "story_id": "L10",
+      "tier": "lead",
+      "headline": "Australia's southeast faces high bushfire risk during a heatwave",
+      "image_headline": "AUSTRALIA HEAT / FIRE RISK",
+      "image_fact": "High fire danger in southeast",
+      "provenance_level": "single_report_no_direct_primary",
+      "provenance_note": "Weather/fire authorities are quoted by Reuters in the inherited campaign evidence. Their homepage is not a dated warning or article. Direct primary support has not been verified; Reuters full-text fetch returned 401. No independent-primary corroboration claim is made.",
+      "removed_supports": [{"publisher": "Australian weather and fire authorities", "url": "https://www.bom.gov.au/", "reason": "Homepage is not dated article-level primary evidence; removed rather than inventing a warning URL."}],
+      "region": "Oceania",
+      "beat": "climate/weather",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/australias-southeast-faces-high-bushfire-risk-heatwave-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/environment/australias-southeast-faces-high-bushfire-risk-heatwave-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 Sydney report quotes Australia's weather bureau and rural fire authority.",
+        "Primary agencies were reportedly quoted by Reuters; no direct dated agency warning was retrieved. This does not constitute separately verified primary support."
+      ],
+      "concise_fact": "New South Wales was forecast to reach the high 30s Celsius and fire danger was rated high in many areas, driven by a strong El Ni\u00f1o pattern.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/environment/australias-southeast-faces-high-bushfire-risk-heatwave-2026-12-05/",
+          "kind": "independent report"
+        }
+      ],
+      "acceptance_rejection_reason": "Retained as a 5 December Reuters report from inherited campaign evidence; primary-agency corroboration downgraded to indirect quotations only. Unsupported homepage removed.",
+      "why_it_matters": "Heat, drought and fire weather raised immediate safety concerns in a fire-prone region."
+    },
+    {
+      "story_id": "L11",
+      "tier": "lead",
+      "headline": "Former shooter Gagan Narang becomes India's Olympic Association chief",
+      "image_headline": "INDIA: NARANG LEADS IOA",
+      "image_fact": "2036 Olympic bid in focus",
+      "provenance_level": "single_report_no_direct_primary",
+      "provenance_note": "The IOA statement is described only through Reuters in inherited campaign evidence. The IOA homepage is not a dated statement. No direct IOA record or independent corroboration was verified; Reuters full-text fetch returned 401.",
+      "removed_supports": [{"publisher": "Indian Olympic Association", "url": "https://olympic.ind.in/", "reason": "Homepage is not an election statement or article-level primary record; removed rather than inventing a URL."}],
+      "region": "South Asia",
+      "beat": "sport/governance",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/former-shooter-narang-becomes-indias-olympic-chief-2036-bid-gathers-pace-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/india/former-shooter-narang-becomes-indias-olympic-chief-2036-bid-gathers-pace-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 New Delhi report gives the election result and 2036 bid context.",
+        "An IOA statement was reportedly quoted by Reuters, but no direct statement URL or record was verified; it is indirect attributed support only."
+      ],
+      "concise_fact": "Narang was elected unopposed as the first Olympic medallist to head the IOA and will help steer India's 2036 bid.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/india/former-shooter-narang-becomes-indias-olympic-chief-2036-bid-gathers-pace-2026-12-05/",
+          "kind": "independent report"
+        }
+      ],
+      "acceptance_rejection_reason": "Retained as a 5 December Reuters report from inherited campaign evidence, not a directly verified IOA election record. Unsupported homepage removed and primary provenance downgraded.",
+      "why_it_matters": "The leadership change linked Indian sport governance to a major Olympic-hosting ambition."
+    },
+    {
+      "story_id": "L12",
+      "tier": "lead",
+      "headline": "Stones and bottles target Venezuelan opposition leader Machado's convoy",
+      "image_headline": "VENEZUELA: CONVOY HIT",
+      "image_fact": "Stones and bottles; convoy goes on",
+      "region": "Latin America/Caribbean",
+      "beat": "politics/security",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/media-telecom/convoy-venezuelan-opposition-leader-machado-targeted-with-stones-bottles-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/media-telecom/convoy-venezuelan-opposition-leader-machado-targeted-with-stones-bottles-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 report is based on a Reuters witness and records the convoy's continued journey.",
+        "Primary support is the direct eyewitness observation described by Reuters."
+      ],
+      "concise_fact": "A Reuters witness saw objects thrown at Mar\u00eda Corina Machado's convoy in western Venezuela; no injuries were apparent and the convoy continued.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters witness",
+          "url": "https://www.reuters.com/business/media-telecom/convoy-venezuelan-opposition-leader-machado-targeted-with-stones-bottles-2026-12-05/",
+          "kind": "direct eyewitness record"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The incident showed the security pressure around a returning opposition movement."
+    },
+    {
+      "story_id": "L13",
+      "tier": "lead",
+      "headline": "US Army prepares a firing-squad execution at Fort Hood",
+      "image_headline": "EXECUTION SET / 2009 ATTACK KILLED 13",
+      "image_headline_lines": ["EXECUTION SET /", "2009 ATTACK", "KILLED 13"],
+      "image_fact": "5 Dec preparations",
+      "historical_attack_at": "2009",
+      "region": "North America",
+      "beat": "law/justice",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 Fort Hood report gives the time, historical first and casualty counts.",
+        "AP search result: Dec 5 update independently reports the scheduled execution and 2009 victims.",
+        "Continuation direct fetch of Reuters syndicated by Arab News: Army prepared on Saturday; execution scheduled 1 p.m. CST (1900 GMT); 13 killed and 31 wounded belong to the 2009 attack. Preparations, not 13 new deaths or a completed execution, are the 5 December news."
+      ],
+      "concise_fact": "The Army prepared to execute Nidal Hasan at Fort Hood; the 2009 attack killed 13 and wounded 31, and the execution would be the first US military firing squad since World War II.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/cdbac6156f4415d0d4fbfe3cdb00ad65",
+          "kind": "independent report"
+        },
+        {
+          "publisher": "Reuters via Arab News",
+          "url": "https://www.arabnews.com/world/us-army-prepares-to-execute-fort-hood-shooter-nidal-hasan-3015295",
+          "kind": "directly retrieved Reuters syndication; execution preparations and historical 2009 casualties"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted for 5 December execution preparations/scheduling only. The 13 deaths are historical casualties of the 2009 attack. No completed execution is claimed.",
+      "why_it_matters": "A rare execution revisited a defining military-base attack and raised legal and ethical debate."
+    },
+    {
+      "story_id": "B01",
+      "tier": "brief",
+      "headline": "Bitcoin trades below $50,000 at $41,399.77 on 5 December, Reuters reports",
+      "image_headline": "BITCOIN BELOW $50,000",
+      "first_report_scope": "This Saturday price observation only. The initial threshold crossing was reported 4 December.",
+      "region": "Global",
+      "beat": "technology/finance",
+      "event_at": "2026-12-05T13:05:00Z",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "Reuters Dec 5 dateline; observation at 8:05 a.m. ET (1305 GMT), Saturday",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Q02 returned the original Reuters article. Direct article extraction succeeded and says: Dec 5 (Reuters), Bitcoin was down around 13.8% at $41,399.77 at 8:05 a.m. ET (1305 GMT) on Saturday.",
+        "The initial crossing below $50,000 was already reported Friday 4 December in Yahoo Finance/SBS and others. Only the separately dated 5 December price observation qualifies here; not a first crossing or first report on 5 December."
+      ],
+      "concise_fact": "Reuters reported Bitcoin at $41,399.77, down around 13.8%, at 13:05 GMT on Saturday 5 December. This is below the campaign's $50,000 threshold; no cause or first-crossing timing is inferred.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+          "kind": "original dated price report; direct full-text extraction"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: actual price observation occurred 5 December 2026 at 13:05 GMT, in the original Reuters article. Replaces the homepage-only World Bank B01 brief. It is not labeled as the first sub-$50,000 trade or report.",
+      "why_it_matters": "The Saturday price report documents the continuing cryptocurrency sell-off.",
+      "replaces": {"story_id": "B01", "headline": "World Bank aims to match a record $100 billion funding round", "source_url": "https://www.reuters.com/world/", "reason": "Weak homepage-only source; replacement has directly retrieved, time-specific original article evidence."}
+    },
+    {
+      "story_id": "B02",
+      "tier": "brief",
+      "headline": "Kremlin asks Europe to clarify its position on Ukraine talks",
+      "image_headline": "KREMLIN: TALK POSITION",
+      "region": "Europe",
+      "beat": "diplomacy/conflict",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 5 report quotes Kremlin spokesman Dmitry Peskov and the joint statement.",
+        "Times of Israel liveblog search result independently carried the same dated development."
+      ],
+      "concise_fact": "Moscow said European nations should clarify their position before any change to negotiations; a joint EU, E5, NATO and Ukraine statement had urged talks.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The diplomatic format remained contested even as parties called for negotiations."
+    },
+    {
+      "story_id": "B03",
+      "tier": "brief",
+      "headline": "Tanker struck by an unidentified projectile off Fujairah",
+      "image_headline": "UAE TANKER / FIRE OUT",
+      "region": "Middle East",
+      "beat": "maritime/security",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unidentified-projectile-off-uaes-fujairah-ukmto-says-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/middle-east/tanker-struck-by-unidentified-projectile-off-uaes-fujairah-ukmto-says-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 report directly attributes vessel status and crew safety to UKMTO.",
+      "concise_fact": "UKMTO said a tanker 18 nautical miles east of Fujairah was hit, caught fire and was accounted for with all crew safe.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "UKMTO via Reuters",
+          "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unidentified-projectile-off-uaes-fujairah-ukmto-says-2026-12-05/",
+          "kind": "primary maritime report cited"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The incident added to shipping risk near a strategic Gulf route."
+    },
+    {
+      "story_id": "B04",
+      "tier": "brief",
+      "headline": "Hezbollah chief vows more protests against Lebanon's government",
+      "image_headline": "LEBANON: PROTESTS",
+      "region": "Middle East",
+      "beat": "politics/security",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Beirut report gives the four days of protests and the 13-person case.",
+      "concise_fact": "Naim Qassem said Hezbollah would use protests and other political action after the government referred a weapons case involving 13 people to a security court.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The standoff tested Lebanon's postwar state authority and the group's political role."
+    },
+    {
+      "story_id": "B05",
+      "tier": "brief",
+      "headline": "Saudi Arabia says a Houthi missile hit Farasan port",
+      "image_headline": "SAUDI PORT / MISSILE",
+      "region": "Middle East",
+      "beat": "conflict/security",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "AP",
+      "source_url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+      "source_urls": [
+        "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+      ],
+      "date_evidence": "AP search result: Dec 5 roundup explicitly attributes the claim and says it could not independently verify it.",
+      "concise_fact": "Saudi Arabia said a ballistic missile hit a pier at Farasan port with limited damage and no injuries; AP noted claims were not independently verified.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+          "kind": "attributed report; verification caveat retained"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The attributed claim showed how strikes and counterclaims were widening regional risk."
+    },
+    {
+      "story_id": "B06",
+      "tier": "brief",
+      "headline": "Italy urges firms to map encryption against AI and quantum threats",
+      "image_headline": "ITALY: MAP ENCRYPTION",
+      "region": "Europe",
+      "beat": "technology/cyber",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Rome report attributes four priority measures to Italy's ACN.",
+      "concise_fact": "Italy's cybersecurity agency urged companies and public bodies to inventory encryption systems and prepare replacements.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Italy ACN via Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+          "kind": "primary agency statement cited"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "Governments moved from abstract warnings to practical post-quantum preparation."
+    },
+    {
+      "story_id": "B07",
+      "tier": "brief",
+      "headline": "Italian health workers march over funding and staff shortages",
+      "image_headline": "ITALY: HEALTH MARCH",
+      "region": "Europe",
+      "beat": "health/labor",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/world-at-work/italian-health-workers-protest-over-funding-cuts-staff-shortages-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/world-at-work/italian-health-workers-protest-over-funding-cuts-staff-shortages-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Rome report names the participating groups and the \u20ac42 billion out-of-pocket figure.",
+      "concise_fact": "Doctors, nurses, students and researchers from more than 60 unions and associations were expected to march in Rome.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/italian-health-workers-protest-over-funding-cuts-staff-shortages-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The protest focused attention on public health capacity, wages and access to care."
+    },
+    {
+      "story_id": "B08",
+      "tier": "brief",
+      "headline": "Belgium calls coalition budget talks to avert government collapse",
+      "image_headline": "BELGIUM: BUDGET TALKS",
+      "region": "Europe",
+      "beat": "politics/economy",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Brussels report gives the talks date, savings target and deficit forecast.",
+      "concise_fact": "Prime Minister Bart De Wever called coalition partners back for talks; the government sought \u20ac10 billion in savings before a Dec 31 deadline.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "Budget strain threatened coalition stability in the euro zone."
+    },
+    {
+      "story_id": "B09",
+      "tier": "brief",
+      "headline": "Mercedes deal keeps German plant closures off the table",
+      "image_headline": "MERCEDES: SITES SAVED",
+      "region": "Europe",
+      "beat": "industry/labor",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Berlin report gives the deal size and hours.",
+      "concise_fact": "Mercedes and labor representatives agreed on more than \u20ac7 billion of investment in exchange for concessions including two and a half extra weekly hours.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "Industrial transition combined investment promises with worker concessions."
+    },
+    {
+      "story_id": "B10",
+      "tier": "brief",
+      "headline": "Indian Oil approves $1.79 billion green ammonia and petrochemical projects",
+      "image_headline": "INDIA OIL: $1.79B",
+      "region": "South Asia",
+      "beat": "energy/industry",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/indias-ioc-approves-18-billion-green-ammonia-petrochemical-projects-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/india/indias-ioc-approves-18-billion-green-ammonia-petrochemical-projects-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 New Delhi report gives the rupee, dollar and capacity figures.",
+      "concise_fact": "Indian Oil approved projects worth 166.49 billion rupees, including a 500,000-tonne-per-year green ammonia plant.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/india/indias-ioc-approves-18-billion-green-ammonia-petrochemical-projects-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The investment linked industrial expansion to lower-carbon fuel production."
+    },
+    {
+      "story_id": "B11",
+      "tier": "brief",
+      "headline": "New Zealand recount confirms Labour win in Wairarapa",
+      "image_headline": "NZ RECOUNT: LABOUR",
+      "region": "Oceania",
+      "beat": "elections/democracy",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/recount-confirms-labour-winner-tightly-contested-nz-electorate-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/asia-pacific/recount-confirms-labour-winner-tightly-contested-nz-electorate-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 report names the Electoral Commission, electorate and coalition implication.",
+      "concise_fact": "A judicial recount confirmed Labour's Keiran McAnulty won Wairarapa; National remained one seat short of a parliamentary majority.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "New Zealand Electoral Commission via Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/recount-confirms-labour-winner-tightly-contested-nz-electorate-2026-12-05/",
+          "kind": "primary election record cited"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The result mattered for coalition arithmetic after an election without a clear winner."
+    },
+    {
+      "story_id": "B12",
+      "tier": "brief",
+      "headline": "Japan weighs up to $18.8 billion a year in household support",
+      "image_headline": "JAPAN: \u00a53T SUPPORT",
+      "region": "East Asia",
+      "beat": "economy/social policy",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Tokyo report attributes the proposal and figures to Nikkei.",
+      "concise_fact": "Nikkei reported an income-linked scheme costing up to nearly 3 trillion yen a year and covering about 34 million workers.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters / Nikkei",
+          "url": "https://www.reuters.com/markets/asia/japan-eyes-household-support-programme-up-188-billion-year-nikkei-says-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The proposal framed cost-of-living relief as a large future fiscal commitment."
+    },
+    {
+      "story_id": "B13",
+      "tier": "brief",
+      "headline": "Binance launches a $10 million crypto encryption program",
+      "image_headline": "BINANCE: $10M CRYPTO",
+      "region": "Global",
+      "beat": "technology/finance",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-for-ai-driven-encryption-threats-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-for-ai-driven-encryption-threats-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 report quotes Binance's program size and purpose.",
+      "concise_fact": "Binance said its program would fund research and tools to help crypto prepare for AI-driven encryption threats and post-quantum migration.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-for-ai-driven-encryption-threats-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The announcement showed security anxiety spreading from AI labs to financial infrastructure."
+    },
+    {
+      "story_id": "B14",
+      "tier": "brief",
+      "headline": "OpenAI and Anthropic accelerate safeguards against crypto attacks",
+      "image_headline": "AI LABS: CRYPTO SAFETY",
+      "region": "Global",
+      "beat": "technology/cyber",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 report quotes the companies' joint statement and migration target.",
+      "concise_fact": "The companies said they would advance migration to post-quantum cryptography, while restricting access to sensitive research.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The labs treated newly discovered cryptographic weaknesses as a security issue without an immediate public threat."
+    },
+    {
+      "story_id": "B15",
+      "tier": "brief",
+      "headline": "Fuel shortages leave Cuba's sea-turtle patrols unable to work",
+      "image_headline": "CUBA: TURTLES UNGUARDED",
+      "region": "Latin America/Caribbean",
+      "beat": "environment",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/environment/crisis-bites-cubas-endangered-sea-turtles-fend-themselves-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/environment/crisis-bites-cubas-endangered-sea-turtles-fend-themselves-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Bahia Honda report gives the fuel shortage and enforcement impact.",
+      "concise_fact": "Cuban inspectors told Reuters their patrol boats lacked fuel and environmental enforcement had nearly stopped, risking illegal turtle poaching.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/business/environment/crisis-bites-cubas-endangered-sea-turtles-fend-themselves-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "A fuel and public-service crisis reached a migratory species and coastal enforcement."
+    },
+    {
+      "story_id": "B16",
+      "tier": "brief",
+      "headline": "Ghanaian deportation case tests US third-country policy",
+      "image_headline": "US DEPORTATION CASE",
+      "region": "North America",
+      "beat": "law/migration",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/ghanaian-womans-ordeal-shows-stakes-us-supreme-court-deportation-clash-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/legal/government/ghanaian-womans-ordeal-shows-stakes-us-supreme-court-deportation-clash-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Washington report cites court records reviewed by Reuters and identifies the subject by initials.",
+      "concise_fact": "Reuters reported the case of a Ghanaian nurse deported via Sierra Leone despite protection from return to Ghana; the Supreme Court case concerned third-country deportations.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ghanaian-womans-ordeal-shows-stakes-us-supreme-court-deportation-clash-2026-12-05/",
+          "kind": "dated report with court-record support"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The personal account illustrated the stakes of a pending legal test over deportation safeguards."
+    },
+    {
+      "story_id": "B17",
+      "tier": "brief",
+      "headline": "US regulator rejects petition to recall 2.2 million Teslas",
+      "image_headline": "TESLA: 2.2M PETITION",
+      "region": "North America",
+      "beat": "transport/regulation",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 report attributes the decision and conclusion to NHTSA.",
+      "concise_fact": "NHTSA closed a petition seeking a recall of an estimated 2.2 million vehicles, saying the cited incidents were likely driver error.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "NHTSA via Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+          "kind": "primary regulator decision cited"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The decision affected a large vehicle fleet and the boundary between defect claims and driver responsibility."
+    },
+    {
+      "story_id": "B18",
+      "tier": "brief",
+      "headline": "Luigi Mangione asks for no more than 25 years in prison",
+      "image_headline": "MANGIONE: 25-YEAR ASK",
+      "region": "North America",
+      "beat": "law/justice",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/luigi-mangione-suggests-25-year-sentence-health-insurance-ceo-killing-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/legal/government/luigi-mangione-suggests-25-year-sentence-health-insurance-ceo-killing-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 New York report describes the court filing and scheduled sentencing.",
+      "concise_fact": "Mangione's lawyers urged a New York judge to impose no more than 25 years; prosecutors' recommendation was due Dec 11.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/legal/government/luigi-mangione-suggests-25-year-sentence-health-insurance-ceo-killing-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The filing moved a high-profile US criminal case toward sentencing."
+    },
+    {
+      "story_id": "B19",
+      "tier": "brief",
+      "headline": "Ghana and South Africa move closer to the 2027 Women's World Cup",
+      "image_headline": "AFRICA: WC PLAYOFFS",
+      "region": "Africa",
+      "beat": "sport",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/sports/soccer/ghana-south-africa-edge-closer-2027-womens-world-cup-spot-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/sports/soccer/ghana-south-africa-edge-closer-2027-womens-world-cup-spot-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 sports report gives the teams, stage and venue.",
+      "concise_fact": "Ghana and South Africa finished as the top two teams in the preliminary phase of inter-confederation playoffs in Morocco.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/sports/soccer/ghana-south-africa-edge-closer-2027-womens-world-cup-spot-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "A sporting result affected the path to the next global women's tournament."
+    },
+    {
+      "story_id": "B20",
+      "tier": "brief",
+      "headline": "Isack Hadjar takes his first Formula One pole in Abu Dhabi",
+      "image_headline": "F1: HADJAR POLE",
+      "region": "Middle East",
+      "beat": "sport",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/sports/formula1/hadjar-takes-first-f1-pole-last-race-season-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/sports/formula1/hadjar-takes-first-f1-pole-last-race-season-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 world-page listing reports the pole at Abu Dhabi.",
+      "concise_fact": "Hadjar took the first pole of his F1 career in the final race of the season in Abu Dhabi.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/sports/formula1/hadjar-takes-first-f1-pole-last-race-season-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The result marked a career milestone at the season finale."
+    },
+    {
+      "story_id": "B21",
+      "tier": "brief",
+      "headline": "Manchester United match delayed after protest blocks team bus",
+      "image_headline": "MAN UTD: PROTEST DELAY",
+      "region": "Europe",
+      "beat": "sport/society",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "AP",
+      "source_url": "https://www.the-journal.com/associated-press/?q&start=990",
+      "source_urls": [
+        "https://www.the-journal.com/associated-press/?q&start=990"
+      ],
+      "date_evidence": "AP search result: Dec 5 associated-press page lists the delayed match and training-ground protest.",
+      "concise_fact": "A fan protest outside Manchester United's training ground blocked the coach and delayed the Premier League match with Coventry.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "AP via The Journal",
+          "url": "https://www.the-journal.com/associated-press/?q&start=990",
+          "kind": "dated syndicated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The disruption showed how supporter anger can spill into match operations."
+    },
+    {
+      "story_id": "B22",
+      "tier": "brief",
+      "headline": "Singapore conditionally approves 900 MW and 1.3 GW low-carbon imports",
+      "image_headline": "SINGAPORE: 2.2GW POWER",
+      "region": "Southeast Asia",
+      "beat": "energy/climate",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Kuala Lumpur report quotes Prime Ministers Lawrence Wong and Anwar Ibrahim.",
+      "concise_fact": "Singapore's Energy Market Authority conditionally approved 900 MW from Johor and a combined 1.3 GW from Vietnam and Peninsular Malaysia.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "Cross-border power planning tied Singapore's energy security to regional decarbonization."
+    },
+    {
+      "story_id": "B23",
+      "tier": "brief",
+      "headline": "Singapore Airlines and Malaysia Airlines plan an enhanced fare arrangement",
+      "image_headline": "SINGAPORE / MALAYSIA AIR",
+      "region": "Southeast Asia",
+      "beat": "transport/business",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Kuala Lumpur report gives the planned arrangement and early-next-year timing.",
+      "concise_fact": "The airlines planned an arrangement allowing eligible travelers to switch to an earlier flight on either carrier.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/singapore-malaysia-airlines-introduce-enhanced-fare-arrangement-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The plan linked two national airlines through a practical regional travel change."
+    },
+    {
+      "story_id": "B24",
+      "tier": "brief",
+      "headline": "Heavy rain floods Gaza tents and raises health fears",
+      "image_headline": "GAZA: RAIN FLOODS TENTS",
+      "region": "Middle East",
+      "beat": "humanitarian/weather",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "AP",
+      "source_url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+      "source_urls": [
+        "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
+      ],
+      "date_evidence": "AP search result: Dec 5 roundup describes flooding, damaged tents and sanitation risks.",
+      "concise_fact": "AP reported water pooling in shelters and said aid groups warned damaged sanitation could spread disease; the UN said about 40,000 shelters had been damaged since November.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "AP",
+          "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
+          "kind": "dated attributed report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "Weather turned displacement into an immediate shelter and public-health crisis."
+    },
+    {
+      "story_id": "B25",
+      "tier": "brief",
+      "headline": "Ireland proposes softer EU car CO2 targets and wider Made in Europe rules",
+      "image_headline": "EU: CAR CO2 RULES",
+      "region": "Europe",
+      "beat": "climate/industry",
+      "event_at": "2026-12-05",
+      "first_report_at": "2026-12-05",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/"
+      ],
+      "date_evidence": "Reuters search result: Dec 5 Brussels report gives the proposal and the Wednesday vote plan.",
+      "concise_fact": "Ireland proposed changes that would count British vehicles and some Japanese and South Korean components as Made in Europe and soften targets.",
+      "verification_status": "accepted",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
+          "kind": "dated report"
+        }
+      ],
+      "acceptance_rejection_reason": "Accepted: dated evidence shows an event or first report on 5 Dec 2026; publisher is named in the image.",
+      "why_it_matters": "The proposal tested the pace of transport decarbonization and industrial protection."
+    }
+  ]
+}

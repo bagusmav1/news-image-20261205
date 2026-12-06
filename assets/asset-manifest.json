@@ -1,0 +1,15 @@
+{
+  "asset": "assets/entry-polished.png",
+  "sha256": "ec61554762a96dd7df1ff9e64d0c916ee15056e146919690306b3bc8f67c7ca3",
+  "bytes": 470508,
+  "size": [
+    1024,
+    1024
+  ],
+  "ledger_sha256": "0a0e239f6ccfa2c9f45caef5189073033b8c771d0c8cbd2b305d61874e4717bd",
+  "generator_sha256": "a2f2fbc6d3c9faba200b9c2de1eeb99e22892ea2c860049a53b2d0b4d550bde7",
+  "accepted_story_count": 38,
+  "lead_count": 13,
+  "brief_count": 25,
+  "feature_title": "5 Dec 2026: 38 dated stories, 13 illustrated leads, linked regional story map and source-labeled briefs"
+}

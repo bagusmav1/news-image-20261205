@@ -1,0 +1,214 @@
+{
+  "campaign": "news-image-20261205",
+  "coverage_date": "2026-12-05",
+  "rejected_story_count": 8,
+  "stories": [
+    {
+      "story_id": "R01",
+      "tier": "rejected",
+      "headline": "TSMC clarifies its Arizona investment figure",
+      "image_headline": "",
+      "region": "East Asia/North America",
+      "beat": "industry",
+      "event_at": "2026-12-04",
+      "first_report_at": "2026-12-04",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-in-arizona-factory-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-in-arizona-factory-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: story dateline is Dec 4 despite a Dec 5 URL/update."
+      ],
+      "concise_fact": "TSMC said its official Arizona investment remained $265 billion after a Dec 4 ceremony.",
+      "verification_status": "rejected",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-in-arizona-factory-2026-12-05/",
+          "kind": "dated source"
+        }
+      ],
+      "acceptance_rejection_reason": "Rejected: underlying announcement and first report are 4 Dec; the 5 Dec page is an update with no qualifying new event.",
+      "why_it_matters": ""
+    },
+    {
+      "story_id": "R02",
+      "tier": "rejected",
+      "headline": "Trump speaks at the Reagan National Defense Forum",
+      "image_headline": "",
+      "region": "North America",
+      "beat": "politics/defense",
+      "event_at": "2026-12-04",
+      "first_report_at": "2026-12-04",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/trump-touts-us-industrial-revival-defense-forum-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/us/trump-touts-us-industrial-revival-defense-forum-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: dateline says Simi Valley, Dec 4."
+      ],
+      "concise_fact": "The event occurred Friday Dec 4 at the Reagan Library.",
+      "verification_status": "rejected",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-touts-us-industrial-revival-defense-forum-2026-12-05/",
+          "kind": "dated source"
+        }
+      ],
+      "acceptance_rejection_reason": "Rejected: Dec 5 page reports a Dec 4 event and gives no new event or first report on Dec 5.",
+      "why_it_matters": ""
+    },
+    {
+      "story_id": "R03",
+      "tier": "rejected",
+      "headline": "Plane drops leaflets over Havana",
+      "image_headline": "",
+      "region": "Latin America/Caribbean",
+      "beat": "security",
+      "event_at": "2026-12-04",
+      "first_report_at": "2026-12-04",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/3fec1b0a85a0/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04",
+      "source_urls": [
+        "https://www.reuters.com/3fec1b0a85a0/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04"
+      ],
+      "date_evidence": [
+        "Reuters search result: Havana dateline and URL are Dec 4."
+      ],
+      "concise_fact": "Cuban authorities condemned a small plane's Friday airspace violation.",
+      "verification_status": "rejected",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04",
+          "kind": "dated source"
+        }
+      ],
+      "acceptance_rejection_reason": "Rejected: event and first report are 4 Dec; later page updates do not create a qualifying Dec 5 event.",
+      "why_it_matters": ""
+    },
+    {
+      "story_id": "R04",
+      "tier": "rejected",
+      "headline": "India's RBI raises its repo rate to 6%",
+      "image_headline": "",
+      "region": "South Asia",
+      "beat": "economy/finance",
+      "event_at": "2026-12-04",
+      "first_report_at": "2026-12-04",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-grow-2026-12-04/",
+      "source_urls": [
+        "https://www.reuters.com/world/india/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-grow-2026-12-04/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 4 dateline and URL."
+      ],
+      "concise_fact": "The Reserve Bank of India raised its repo rate 50 basis points to 6% on Friday.",
+      "verification_status": "rejected",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/india/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-grow-2026-12-04/",
+          "kind": "dated source"
+        }
+      ],
+      "acceptance_rejection_reason": "Rejected: first report and event are 4 Dec, not 5 Dec.",
+      "why_it_matters": ""
+    },
+    {
+      "story_id": "R05",
+      "tier": "rejected",
+      "headline": "Mercosur leaders debate the bloc's trade future",
+      "image_headline": "",
+      "region": "Latin America/Caribbean",
+      "beat": "trade/diplomacy",
+      "event_at": "2026-12-04",
+      "first_report_at": "2026-12-04",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/south-americas-mercosur-leaders-gather-amid-milei-lula-tensions-trade-disputes-2026-12-04/",
+      "source_urls": [
+        "https://www.reuters.com/world/americas/south-americas-mercosur-leaders-gather-amid-milei-lula-tensions-trade-disputes-2026-12-04/"
+      ],
+      "date_evidence": [
+        "Reuters search result: Dec 4 dateline and description."
+      ],
+      "concise_fact": "Mercosur leaders gathered in Montevideo on Friday amid Argentina-Brazil tensions.",
+      "verification_status": "rejected",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/americas/south-americas-mercosur-leaders-gather-amid-milei-lula-tensions-trade-disputes-2026-12-04/",
+          "kind": "dated source"
+        }
+      ],
+      "acceptance_rejection_reason": "Rejected: event and first report are 4 Dec; no qualifying new Dec 5 event was evidenced.",
+      "why_it_matters": ""
+    },
+    {
+      "story_id": "R06",
+      "tier": "rejected",
+      "headline": "China says it used water cannon against a Philippine vessel",
+      "image_headline": "",
+      "region": "East Asia/Southeast Asia",
+      "beat": "maritime/security",
+      "event_at": "2026-12-05 local unclear",
+      "first_report_at": "2026-12-06 publisher dateline",
+      "published_at": "2026-12-05",
+      "published_timezone": "publisher date; time not stated in retained search evidence",
+      "publisher": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/china-says-it-used-water-cannon-against-philippine-vessel-south-china-sea-2026-12-05/",
+      "source_urls": [
+        "https://www.reuters.com/world/china/china-says-it-used-water-cannon-against-philippine-vessel-south-china-sea-2026-12-05/"
+      ],
+      "date_evidence": [
+        "Reuters search result: headline URL says Dec 5 but dateline is Dec 6."
+      ],
+      "concise_fact": "The result page's dateline says Beijing, Dec 6, while describing Saturday's incident.",
+      "verification_status": "rejected",
+      "primary_or_independent_support": [
+        {
+          "publisher": "Reuters",
+          "url": "https://www.reuters.com/world/china/china-says-it-used-water-cannon-against-philippine-vessel-south-china-sea-2026-12-05/",
+          "kind": "ambiguous dated source"
+        }
+      ],
+      "acceptance_rejection_reason": "Rejected conservatively: publisher evidence is internally date-ambiguous (Dec 6 dateline), so the 5 Dec qualifying date cannot be verified without a timezone-resolved first report.",
+      "why_it_matters": ""
+    },
+    {
+      "story_id": "R07", "tier": "rejected",
+      "headline": "Bitcoin first crosses below $50,000 on 5 December",
+      "verification_status": "rejected",
+      "event_at": "2026-12-04",
+      "source_url": "https://www.yahoo.com/finance/markets/crypto/article/bitcoin-breaks-key-50000-level-and-dips-lower-as-quantum-computing-fears-mount-203914033.html",
+      "date_evidence": ["Q01 reports Friday afternoon trading below $48,000. SBS also describes Dec 4 Western-time trading."],
+      "acceptance_rejection_reason": "Reject first-crossing/first-report-on-5-Dec interpretation; localized Saturday timestamp does not change Friday's event. A separate Saturday Reuters observation at 13:05 GMT is accepted as B01.",
+      "evidence_log": "evidence/editorial-search-log.json"
+    },
+    {
+      "story_id": "R08", "tier": "rejected",
+      "headline": "New Hormuz mine hits on 5 December",
+      "verification_status": "rejected",
+      "event_at": null, "first_report_at": null,
+      "source_url": "https://english.aawsat.com/world/5348938-irans-revolutionary-guards-3-oil-tankers-hit-naval-mines-strait-hormuz",
+      "source_urls": ["https://english.aawsat.com/world/5330452-irans-guards-say-tanker-exploded-after-hitting-mine-strait-hormuz", "https://www.newsday.com/news/nation/saudi-houthis-f16-doha-forum-gaza-december-5-2026-s80739"],
+      "date_evidence": ["Article 5348938 is explicitly 10:37, 4 December 2026 and describes a Friday claim since Thursday night.", "Article 5330452 is explicitly 06:37, 17 October 2026, despite the search result's 5 December page header.", "AP on 5 December reports an unverified five-tanker explosion claim but explicitly says cause unclear; mines/projectiles refer to prior incidents."],
+      "acceptance_rejection_reason": "No original-source evidence establishes a new mine event or first report on 5 December within six targeted searches combined with Bitcoin. Earlier mine claims are not independently verified; Saturday explosions must not be relabeled as mine hits. No brief replaced for this topic.",
+      "evidence_log": "evidence/editorial-search-log.json"
+    }
+  ]
+}
