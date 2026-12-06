@@ -1,5 +1,9 @@
 # World front page — 5 December 2026
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/bagusmav1/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/bagusmav1/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 38 dated stories, 13 illustrated leads, a linked regional story map and 25 source-labelled briefs in a deterministic 1024×1024 PNG.
 
 ## Run
@@ -31,3 +35,7 @@ This repository is an explicit publication snapshot, not the original build-sess
 No session transcript, private reasoning, hidden instruction, account credential or original repository history is published. The official platform transcript bundle and its manifest do not exist: no safe supported export path satisfying the recorded-instruction requirement has been established. This source snapshot is NOT an official transcript bundle, eligibility proof, clean archive scan, submission, or reviewer approval. Independent final visual/editorial review remains pending.
 
 MIT applies to authored source; see LICENSE. System fonts are not redistributed. Original news reporting belongs to its publishers; the ledger records retrieval and verification limitations.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=awalan-1&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
